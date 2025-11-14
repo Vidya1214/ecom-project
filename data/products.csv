@@ -1,0 +1,401 @@
+product_id,product_name,category,price,cost,stock_quantity,supplier,created_date
+1,Chair 1,Home & Garden,284.19,55.13,283,Supplier 39,2020-08-06
+2,Speaker 2,Electronics,848.59,526.12,105,Supplier 34,2021-11-09
+3,Bike 3,Sports,397.82,389.47,401,Supplier 16,2021-10-10
+4,Shampoo 4,Beauty,248.66,384.66,36,Supplier 34,2019-01-25
+5,Puzzle 5,Toys,140.65,517.18,291,Supplier 27,2021-01-18
+6,Cereal 6,Food & Beverage,181.03,285.25,394,Supplier 5,2019-02-04
+7,Vitamins 7,Health,23.65,133.37,472,Supplier 4,2021-03-26
+8,Chocolate 8,Food & Beverage,632.27,303.12,212,Supplier 28,2021-04-03
+9,Hat 9,Clothing,541.19,371.55,142,Supplier 6,2020-09-26
+10,Shoes 10,Clothing,921.71,584.72,79,Supplier 35,2020-10-31
+11,Nail Polish 11,Beauty,637.94,501.54,348,Supplier 42,2019-05-16
+12,Science Fiction 12,Books,443.1,572.29,122,Supplier 4,2020-05-15
+13,Jacket 13,Clothing,124.82,369.32,28,Supplier 20,2019-12-26
+14,T-Shirt 14,Clothing,710.81,422.39,83,Supplier 32,2020-12-11
+15,Juice 15,Food & Beverage,785.15,433.86,85,Supplier 24,2019-09-17
+16,Science Fiction 16,Books,887.54,464.0,15,Supplier 22,2021-05-29
+17,Mystery 17,Books,73.22,428.83,295,Supplier 41,2019-06-07
+18,Brake Pad 18,Automotive,515.66,37.99,439,Supplier 37,2019-12-08
+19,Board Game 19,Toys,262.55,66.23,293,Supplier 44,2019-08-25
+20,Bike 20,Sports,513.73,31.2,441,Supplier 1,2020-05-15
+21,Headphones 21,Electronics,370.33,552.53,91,Supplier 3,2022-02-06
+22,Lipstick 22,Beauty,328.57,252.67,368,Supplier 21,2020-07-09
+23,Shoes 23,Clothing,379.07,303.71,461,Supplier 4,2020-01-03
+24,Helmet 24,Sports,520.61,32.33,205,Supplier 5,2021-08-10
+25,History 25,Books,846.39,199.74,283,Supplier 30,2019-01-17
+26,Board Game 26,Toys,298.67,471.78,378,Supplier 40,2020-05-11
+27,Oil Filter 27,Automotive,595.76,298.55,395,Supplier 50,2020-02-05
+28,Pasta 28,Food & Beverage,798.0,94.59,477,Supplier 27,2019-02-18
+29,Running Shoes 29,Sports,352.95,504.55,449,Supplier 1,2020-11-17
+30,Speaker 30,Electronics,660.72,510.16,372,Supplier 20,2019-08-01
+31,Running Shoes 31,Sports,983.27,254.79,492,Supplier 4,2019-10-19
+32,Novel 32,Books,53.45,142.73,432,Supplier 34,2021-04-25
+33,Doll 33,Toys,974.8,55.52,48,Supplier 33,2019-10-01
+34,Shampoo 34,Beauty,595.97,42.06,339,Supplier 9,2020-04-29
+35,Cookbook 35,Books,852.39,555.99,201,Supplier 45,2020-10-30
+36,Doll 36,Toys,279.23,49.44,103,Supplier 9,2022-04-12
+37,Jeans 37,Clothing,114.59,272.49,160,Supplier 27,2019-09-05
+38,Chocolate 38,Food & Beverage,964.98,128.54,157,Supplier 30,2020-06-26
+39,T-Shirt 39,Clothing,166.03,413.2,423,Supplier 46,2019-03-24
+40,Helmet 40,Sports,858.0,93.25,364,Supplier 16,2020-12-29
+41,Nail Polish 41,Beauty,58.45,182.81,419,Supplier 12,2019-03-05
+42,Serum 42,Beauty,457.67,450.11,127,Supplier 7,2021-08-04
+43,Socks 43,Clothing,795.86,77.26,31,Supplier 50,2020-03-31
+44,Chair 44,Home & Garden,825.43,226.48,322,Supplier 42,2019-06-22
+45,Bandage 45,Health,266.22,488.58,11,Supplier 5,2020-02-09
+46,Air Freshener 46,Automotive,137.49,543.52,424,Supplier 22,2019-09-08
+47,Headphones 47,Electronics,60.12,554.86,221,Supplier 47,2021-03-19
+48,Car Battery 48,Automotive,388.89,258.87,181,Supplier 14,2020-01-19
+49,Cookbook 49,Books,451.54,93.44,314,Supplier 40,2020-05-18
+50,Biography 50,Books,417.86,332.66,31,Supplier 6,2020-07-26
+51,Lipstick 51,Beauty,425.03,387.38,408,Supplier 34,2020-05-25
+52,Pasta 52,Food & Beverage,29.32,232.59,365,Supplier 23,2021-09-09
+53,Pasta 53,Food & Beverage,489.82,548.04,257,Supplier 21,2021-03-06
+54,Textbook 54,Books,35.79,360.28,15,Supplier 50,2020-07-29
+55,Speaker 55,Electronics,991.61,320.01,392,Supplier 38,2020-04-21
+56,Lamp 56,Home & Garden,255.37,148.49,273,Supplier 48,2019-04-25
+57,Running Shoes 57,Sports,848.03,479.45,181,Supplier 12,2019-12-27
+58,Running Shoes 58,Sports,324.81,444.17,183,Supplier 38,2019-02-27
+59,RC Car 59,Toys,567.96,340.05,96,Supplier 32,2022-01-15
+60,Textbook 60,Books,495.52,58.7,119,Supplier 39,2020-03-24
+61,Smartwatch 61,Electronics,483.2,202.38,314,Supplier 13,2019-09-25
+62,Building Blocks 62,Toys,185.68,482.44,444,Supplier 21,2019-05-02
+63,Laptop 63,Electronics,590.73,550.75,396,Supplier 8,2021-12-13
+64,Action Figure 64,Toys,379.84,565.44,202,Supplier 38,2019-07-26
+65,Puzzle 65,Toys,329.37,585.64,374,Supplier 28,2021-09-24
+66,Board Game 66,Toys,710.1,339.38,455,Supplier 40,2020-12-31
+67,Bike 67,Sports,593.05,109.33,157,Supplier 47,2020-08-26
+68,Chair 68,Home & Garden,731.53,569.53,485,Supplier 37,2021-03-12
+69,Vitamins 69,Health,190.25,194.34,414,Supplier 40,2020-03-28
+70,Vitamins 70,Health,937.31,88.68,381,Supplier 5,2020-05-02
+71,Puzzle 71,Toys,176.2,531.77,45,Supplier 46,2020-11-18
+72,Car Battery 72,Automotive,272.55,153.48,34,Supplier 23,2020-06-09
+73,Hat 73,Clothing,11.26,234.63,375,Supplier 27,2019-12-07
+74,Face Cream 74,Beauty,882.94,213.98,192,Supplier 7,2021-09-08
+75,Pain Relief 75,Health,760.65,139.22,231,Supplier 5,2019-03-10
+76,Novel 76,Books,325.52,571.24,37,Supplier 22,2019-12-15
+77,Lipstick 77,Beauty,734.66,330.49,459,Supplier 6,2020-11-23
+78,Bandage 78,Health,894.28,424.18,220,Supplier 42,2019-12-04
+79,Thermometer 79,Health,165.52,65.25,105,Supplier 13,2021-04-18
+80,Cereal 80,Food & Beverage,926.31,326.37,338,Supplier 19,2020-09-01
+81,Basketball 81,Sports,59.13,345.2,430,Supplier 32,2019-11-11
+82,Tablet 82,Electronics,13.77,57.14,421,Supplier 43,2021-09-10
+83,Basketball 83,Sports,35.47,106.65,149,Supplier 6,2021-08-27
+84,Dress 84,Clothing,787.02,285.21,458,Supplier 43,2020-06-26
+85,Hat 85,Clothing,548.67,115.0,453,Supplier 25,2021-01-26
+86,Plant Pot 86,Home & Garden,54.16,266.65,134,Supplier 15,2020-07-04
+87,Vitamins 87,Health,159.61,419.4,49,Supplier 6,2020-12-05
+88,Snacks 88,Food & Beverage,970.99,355.89,283,Supplier 4,2021-03-03
+89,Snacks 89,Food & Beverage,965.96,413.81,479,Supplier 31,2022-03-18
+90,Dumbbells 90,Sports,305.85,239.91,437,Supplier 46,2019-03-13
+91,Juice 91,Food & Beverage,901.44,481.27,346,Supplier 40,2019-10-29
+92,Socks 92,Clothing,454.54,569.69,85,Supplier 14,2020-01-30
+93,Lamp 93,Home & Garden,429.13,593.03,222,Supplier 13,2019-10-30
+94,First Aid Kit 94,Health,326.54,437.63,413,Supplier 5,2019-06-28
+95,Nail Polish 95,Beauty,403.37,199.05,141,Supplier 34,2021-07-27
+96,Speaker 96,Electronics,703.4,354.61,400,Supplier 27,2019-08-19
+97,Lipstick 97,Beauty,156.71,354.82,388,Supplier 7,2019-08-05
+98,Supplements 98,Health,109.97,175.23,274,Supplier 23,2021-04-21
+99,Biography 99,Books,658.23,345.35,242,Supplier 3,2019-12-19
+100,Biography 100,Books,152.4,367.15,355,Supplier 26,2019-03-21
+101,Perfume 101,Beauty,693.6,34.33,243,Supplier 18,2021-02-01
+102,Tablet 102,Electronics,819.2,185.32,143,Supplier 32,2019-07-21
+103,Tennis Racket 103,Sports,307.47,447.52,396,Supplier 21,2020-07-05
+104,Nail Polish 104,Beauty,649.09,116.82,108,Supplier 27,2021-09-19
+105,Pasta 105,Food & Beverage,380.16,38.44,405,Supplier 11,2019-05-15
+106,Science Fiction 106,Books,511.72,85.71,435,Supplier 34,2022-03-10
+107,Laptop 107,Electronics,200.83,500.59,428,Supplier 4,2020-05-25
+108,Headphones 108,Electronics,60.04,219.42,101,Supplier 18,2021-01-24
+109,Headlight 109,Automotive,402.96,554.23,348,Supplier 2,2020-05-10
+110,Doll 110,Toys,598.09,110.66,445,Supplier 31,2022-02-03
+111,Puzzle 111,Toys,171.87,537.22,383,Supplier 45,2019-07-05
+112,Novel 112,Books,392.69,101.93,292,Supplier 50,2020-03-14
+113,Bike 113,Sports,232.85,128.0,333,Supplier 27,2021-11-17
+114,Speaker 114,Electronics,782.49,461.71,4,Supplier 31,2019-09-28
+115,Garden Tool 115,Home & Garden,802.85,138.14,311,Supplier 20,2020-07-17
+116,Face Cream 116,Beauty,853.06,278.1,111,Supplier 30,2020-09-10
+117,Pasta 117,Food & Beverage,627.36,352.77,3,Supplier 33,2021-02-05
+118,Cereal 118,Food & Beverage,597.82,173.19,350,Supplier 7,2021-09-13
+119,Dress 119,Clothing,988.47,386.15,441,Supplier 18,2020-06-18
+120,Textbook 120,Books,158.42,460.46,460,Supplier 4,2021-04-07
+121,Building Blocks 121,Toys,148.52,20.15,254,Supplier 19,2020-06-15
+122,Face Cream 122,Beauty,394.38,26.01,362,Supplier 37,2020-01-24
+123,Building Blocks 123,Toys,716.23,413.36,326,Supplier 31,2021-01-04
+124,Chocolate 124,Food & Beverage,846.96,505.18,448,Supplier 36,2020-01-06
+125,Novel 125,Books,476.06,445.85,371,Supplier 36,2020-01-10
+126,Building Blocks 126,Toys,98.4,216.39,381,Supplier 20,2021-05-11
+127,Puzzle 127,Toys,267.94,179.96,435,Supplier 8,2021-08-21
+128,Speaker 128,Electronics,638.04,350.29,317,Supplier 5,2021-08-25
+129,Running Shoes 129,Sports,128.61,410.02,271,Supplier 20,2021-04-26
+130,Speaker 130,Electronics,855.69,86.73,102,Supplier 22,2021-04-18
+131,Thermometer 131,Health,151.78,518.12,92,Supplier 50,2019-06-15
+132,Oil Filter 132,Automotive,634.71,110.21,324,Supplier 4,2019-01-10
+133,Oil Filter 133,Automotive,217.28,465.26,295,Supplier 49,2019-11-21
+134,Air Freshener 134,Automotive,765.92,57.38,314,Supplier 28,2021-05-29
+135,Face Cream 135,Beauty,965.66,233.07,19,Supplier 35,2020-02-13
+136,Action Figure 136,Toys,893.08,455.32,271,Supplier 13,2019-02-06
+137,Camera 137,Electronics,736.26,139.63,449,Supplier 23,2020-10-01
+138,Lamp 138,Home & Garden,389.7,355.26,85,Supplier 5,2019-04-04
+139,Cookbook 139,Books,461.36,314.57,268,Supplier 22,2021-06-07
+140,Table 140,Home & Garden,996.17,296.66,384,Supplier 13,2019-12-04
+141,Shampoo 141,Beauty,236.12,437.67,67,Supplier 14,2019-02-14
+142,Bandage 142,Health,177.28,223.12,333,Supplier 3,2021-02-07
+143,History 143,Books,539.38,33.91,24,Supplier 43,2019-08-10
+144,Smartphone 144,Electronics,692.84,252.98,194,Supplier 8,2022-01-25
+145,Biography 145,Books,704.84,127.27,351,Supplier 41,2019-01-20
+146,Biography 146,Books,665.04,399.18,138,Supplier 40,2019-10-08
+147,Serum 147,Beauty,899.63,309.39,316,Supplier 8,2020-08-01
+148,Socks 148,Clothing,115.19,123.19,102,Supplier 50,2020-06-22
+149,Tea 149,Food & Beverage,364.33,248.8,82,Supplier 3,2022-01-27
+150,Tire 150,Automotive,691.31,291.0,120,Supplier 1,2019-01-27
+151,T-Shirt 151,Clothing,836.87,403.07,76,Supplier 6,2021-11-13
+152,Hat 152,Clothing,726.33,543.34,329,Supplier 15,2021-07-24
+153,Cookbook 153,Books,469.62,64.39,89,Supplier 3,2020-08-18
+154,Stuffed Animal 154,Toys,679.99,258.47,59,Supplier 7,2019-04-04
+155,Speaker 155,Electronics,147.0,390.08,168,Supplier 23,2021-06-15
+156,First Aid Kit 156,Health,879.68,60.31,417,Supplier 22,2020-01-10
+157,Jacket 157,Clothing,406.24,276.64,427,Supplier 25,2021-09-06
+158,Sunscreen 158,Beauty,887.25,104.23,67,Supplier 45,2019-05-01
+159,Lamp 159,Home & Garden,421.86,356.5,410,Supplier 37,2021-06-16
+160,Garden Tool 160,Home & Garden,385.94,218.37,14,Supplier 44,2019-09-25
+161,Brake Pad 161,Automotive,121.8,249.71,23,Supplier 5,2020-06-19
+162,Action Figure 162,Toys,707.51,408.37,392,Supplier 48,2022-03-26
+163,Protein Powder 163,Health,978.11,403.56,173,Supplier 34,2021-12-07
+164,Vitamins 164,Health,438.51,437.36,246,Supplier 23,2021-02-27
+165,Vase 165,Home & Garden,828.16,535.78,313,Supplier 4,2019-01-24
+166,Garden Tool 166,Home & Garden,850.35,511.86,445,Supplier 11,2019-06-03
+167,Oil Filter 167,Automotive,248.47,582.24,25,Supplier 33,2020-04-01
+168,Cereal 168,Food & Beverage,384.84,491.18,40,Supplier 30,2021-06-28
+169,Thermometer 169,Health,97.13,301.58,161,Supplier 8,2021-10-15
+170,Smartphone 170,Electronics,409.4,26.32,281,Supplier 1,2019-07-06
+171,Bandage 171,Health,641.15,534.62,287,Supplier 14,2021-07-23
+172,Puzzle 172,Toys,827.05,490.87,432,Supplier 30,2020-11-10
+173,Pasta 173,Food & Beverage,623.55,286.51,336,Supplier 24,2021-07-15
+174,T-Shirt 174,Clothing,761.72,136.94,174,Supplier 23,2020-08-20
+175,Juice 175,Food & Beverage,380.14,68.26,459,Supplier 11,2021-10-05
+176,Vase 176,Home & Garden,719.68,434.33,54,Supplier 17,2020-02-06
+177,Basketball 177,Sports,930.9,238.77,234,Supplier 13,2020-11-23
+178,Socks 178,Clothing,420.32,556.34,428,Supplier 44,2019-09-10
+179,Brake Pad 179,Automotive,661.86,573.93,68,Supplier 32,2019-01-09
+180,Cereal 180,Food & Beverage,58.08,561.51,429,Supplier 38,2021-09-16
+181,Pasta 181,Food & Beverage,921.94,110.44,296,Supplier 12,2019-09-20
+182,Jacket 182,Clothing,660.94,365.67,164,Supplier 33,2021-02-26
+183,Nail Polish 183,Beauty,916.74,458.61,140,Supplier 26,2020-12-03
+184,Biography 184,Books,806.74,87.22,308,Supplier 45,2021-11-15
+185,History 185,Books,704.47,517.12,364,Supplier 48,2022-02-07
+186,Tennis Racket 186,Sports,217.61,430.06,351,Supplier 23,2019-09-29
+187,Garden Tool 187,Home & Garden,547.06,383.94,363,Supplier 8,2020-12-22
+188,Snacks 188,Food & Beverage,586.97,565.89,363,Supplier 27,2021-12-29
+189,History 189,Books,428.15,12.6,54,Supplier 2,2021-02-19
+190,Lamp 190,Home & Garden,673.54,123.94,384,Supplier 11,2020-08-09
+191,Textbook 191,Books,840.98,415.9,151,Supplier 14,2022-01-13
+192,Tablet 192,Electronics,815.88,65.98,444,Supplier 44,2022-02-24
+193,Bike 193,Sports,650.64,236.39,261,Supplier 45,2020-08-12
+194,Headphones 194,Electronics,393.67,574.24,499,Supplier 44,2020-10-02
+195,Coffee 195,Food & Beverage,22.83,154.55,317,Supplier 50,2021-06-26
+196,Bike 196,Sports,707.57,390.34,386,Supplier 38,2022-01-24
+197,Protein Powder 197,Health,778.38,578.75,150,Supplier 29,2019-12-30
+198,Jeans 198,Clothing,962.84,442.37,61,Supplier 25,2019-03-25
+199,Perfume 199,Beauty,561.02,82.39,299,Supplier 17,2019-01-12
+200,Doll 200,Toys,712.58,97.11,78,Supplier 21,2019-04-15
+201,Supplements 201,Health,665.26,296.88,293,Supplier 36,2021-01-03
+202,Socks 202,Clothing,710.59,317.61,489,Supplier 12,2021-12-02
+203,Socks 203,Clothing,510.08,252.48,274,Supplier 26,2019-07-08
+204,Board Game 204,Toys,884.55,399.68,169,Supplier 24,2020-08-24
+205,Helmet 205,Sports,622.09,287.54,287,Supplier 49,2019-01-19
+206,Hat 206,Clothing,352.54,148.01,328,Supplier 40,2020-05-14
+207,Camera 207,Electronics,886.79,231.92,407,Supplier 8,2021-03-01
+208,Mystery 208,Books,726.73,19.7,264,Supplier 50,2021-02-06
+209,Pasta 209,Food & Beverage,513.64,294.65,151,Supplier 42,2020-01-30
+210,RC Car 210,Toys,91.51,62.09,497,Supplier 50,2022-01-06
+211,Coffee 211,Food & Beverage,630.65,130.41,322,Supplier 50,2020-03-12
+212,Serum 212,Beauty,112.88,324.96,359,Supplier 48,2021-06-10
+213,Hat 213,Clothing,689.17,19.13,367,Supplier 22,2019-03-19
+214,T-Shirt 214,Clothing,63.72,477.56,285,Supplier 5,2022-03-23
+215,Yoga Mat 215,Sports,413.55,273.42,207,Supplier 28,2020-10-09
+216,Headphones 216,Electronics,676.56,323.23,328,Supplier 47,2019-05-10
+217,Vitamins 217,Health,703.86,48.19,475,Supplier 33,2019-08-06
+218,History 218,Books,689.01,365.91,144,Supplier 49,2021-06-15
+219,Face Cream 219,Beauty,823.89,23.34,80,Supplier 35,2020-03-26
+220,Cushion 220,Home & Garden,397.07,479.5,279,Supplier 19,2019-10-23
+221,Science Fiction 221,Books,888.1,579.39,443,Supplier 47,2021-02-03
+222,Smartwatch 222,Electronics,876.01,89.12,21,Supplier 1,2022-03-18
+223,Thermometer 223,Health,541.77,568.45,156,Supplier 14,2020-12-05
+224,Dumbbells 224,Sports,906.56,511.62,72,Supplier 11,2020-01-12
+225,Running Shoes 225,Sports,836.39,120.62,92,Supplier 43,2022-03-07
+226,Speaker 226,Electronics,753.52,594.1,281,Supplier 30,2022-01-30
+227,Dress 227,Clothing,674.96,154.16,101,Supplier 47,2022-04-04
+228,Oil Filter 228,Automotive,363.56,404.42,120,Supplier 7,2020-08-06
+229,Vitamins 229,Health,901.11,194.08,230,Supplier 22,2020-09-18
+230,Protein Powder 230,Health,569.89,221.87,161,Supplier 28,2019-12-12
+231,Tablet 231,Electronics,253.7,136.81,378,Supplier 42,2021-06-12
+232,History 232,Books,365.88,409.35,169,Supplier 31,2021-08-05
+233,Oil Filter 233,Automotive,777.01,294.75,55,Supplier 12,2019-06-17
+234,History 234,Books,828.17,535.32,100,Supplier 17,2019-06-06
+235,T-Shirt 235,Clothing,851.08,380.82,416,Supplier 38,2022-03-31
+236,Serum 236,Beauty,594.13,544.25,282,Supplier 17,2022-01-18
+237,Snacks 237,Food & Beverage,657.36,93.44,200,Supplier 15,2020-08-18
+238,Plant Pot 238,Home & Garden,506.1,58.88,186,Supplier 33,2019-01-22
+239,Helmet 239,Sports,964.35,589.2,350,Supplier 11,2021-11-18
+240,Plant Pot 240,Home & Garden,167.62,341.98,289,Supplier 43,2019-10-27
+241,Oil Filter 241,Automotive,50.01,458.08,118,Supplier 5,2020-06-25
+242,Board Game 242,Toys,52.37,128.03,464,Supplier 24,2021-03-05
+243,Brake Pad 243,Automotive,882.73,28.74,332,Supplier 21,2019-07-31
+244,Cereal 244,Food & Beverage,831.34,501.75,134,Supplier 38,2022-01-19
+245,Protein Powder 245,Health,382.88,230.22,300,Supplier 42,2019-06-09
+246,Chocolate 246,Food & Beverage,382.56,544.81,264,Supplier 26,2020-12-23
+247,Doll 247,Toys,794.72,532.87,3,Supplier 33,2019-10-12
+248,Tire 248,Automotive,237.68,311.15,143,Supplier 14,2019-11-04
+249,Chair 249,Home & Garden,368.59,431.8,60,Supplier 43,2020-04-16
+250,Serum 250,Beauty,336.91,72.44,345,Supplier 31,2021-09-08
+251,Running Shoes 251,Sports,169.62,500.85,11,Supplier 16,2019-03-30
+252,Garden Tool 252,Home & Garden,596.41,85.16,262,Supplier 3,2022-03-18
+253,Lamp 253,Home & Garden,174.67,553.86,264,Supplier 26,2022-02-28
+254,Camera 254,Electronics,730.68,493.68,484,Supplier 6,2020-03-19
+255,Headlight 255,Automotive,992.84,521.04,87,Supplier 15,2021-04-21
+256,Protein Powder 256,Health,796.66,493.17,93,Supplier 40,2021-11-12
+257,Textbook 257,Books,726.93,208.89,232,Supplier 39,2019-05-21
+258,Dumbbells 258,Sports,391.6,69.6,103,Supplier 34,2021-10-29
+259,Serum 259,Beauty,158.06,62.3,243,Supplier 40,2019-03-21
+260,Juice 260,Food & Beverage,754.85,60.45,337,Supplier 9,2022-01-09
+261,Speaker 261,Electronics,681.76,261.74,215,Supplier 24,2019-03-30
+262,Snacks 262,Food & Beverage,237.18,482.37,404,Supplier 50,2021-02-19
+263,RC Car 263,Toys,806.56,545.18,428,Supplier 45,2022-03-25
+264,Jacket 264,Clothing,142.53,288.9,119,Supplier 6,2020-08-03
+265,Bandage 265,Health,414.55,117.47,363,Supplier 48,2019-01-15
+266,Bandage 266,Health,126.64,9.28,335,Supplier 14,2020-10-08
+267,Perfume 267,Beauty,115.51,258.51,299,Supplier 17,2020-06-19
+268,Snacks 268,Food & Beverage,569.01,369.07,348,Supplier 26,2020-02-22
+269,Nail Polish 269,Beauty,785.94,292.07,189,Supplier 36,2022-02-10
+270,Oil Filter 270,Automotive,988.61,348.7,396,Supplier 46,2021-03-26
+271,Vase 271,Home & Garden,865.18,75.86,117,Supplier 29,2019-11-28
+272,Jeans 272,Clothing,513.25,472.72,410,Supplier 36,2019-04-17
+273,Plant Pot 273,Home & Garden,964.91,8.15,46,Supplier 10,2021-08-23
+274,Thermometer 274,Health,97.25,161.54,189,Supplier 6,2019-03-19
+275,Face Cream 275,Beauty,617.82,315.0,364,Supplier 39,2019-04-28
+276,Cushion 276,Home & Garden,499.41,11.37,435,Supplier 43,2021-11-27
+277,Textbook 277,Books,43.26,361.71,264,Supplier 45,2020-04-19
+278,Protein Powder 278,Health,677.27,219.05,335,Supplier 1,2019-11-19
+279,Dress 279,Clothing,781.87,215.11,202,Supplier 26,2022-04-15
+280,Running Shoes 280,Sports,25.2,423.66,470,Supplier 6,2022-01-30
+281,Science Fiction 281,Books,831.46,549.43,178,Supplier 23,2020-07-20
+282,Running Shoes 282,Sports,963.42,275.58,206,Supplier 37,2019-01-10
+283,Textbook 283,Books,413.05,68.35,37,Supplier 33,2020-08-25
+284,Action Figure 284,Toys,804.9,574.24,448,Supplier 35,2022-03-23
+285,Science Fiction 285,Books,448.33,229.36,247,Supplier 50,2020-05-13
+286,Stuffed Animal 286,Toys,464.25,279.13,300,Supplier 2,2021-09-14
+287,Dress 287,Clothing,76.87,382.03,112,Supplier 44,2020-04-15
+288,Doll 288,Toys,955.88,312.32,4,Supplier 45,2020-06-23
+289,Yoga Mat 289,Sports,102.07,405.85,420,Supplier 22,2019-06-05
+290,Tea 290,Food & Beverage,481.78,215.36,457,Supplier 37,2020-07-05
+291,Cushion 291,Home & Garden,686.27,546.41,255,Supplier 48,2020-02-13
+292,Bike 292,Sports,249.63,162.92,117,Supplier 13,2020-05-26
+293,First Aid Kit 293,Health,164.43,68.48,471,Supplier 6,2021-10-05
+294,Vitamins 294,Health,766.59,327.18,21,Supplier 31,2021-01-30
+295,First Aid Kit 295,Health,497.41,591.29,459,Supplier 37,2020-07-16
+296,Tire 296,Automotive,984.54,550.02,143,Supplier 26,2020-03-30
+297,Protein Powder 297,Health,63.6,480.57,244,Supplier 35,2019-03-08
+298,Chocolate 298,Food & Beverage,399.77,413.37,89,Supplier 30,2019-09-04
+299,Snacks 299,Food & Beverage,322.48,10.01,345,Supplier 14,2021-02-16
+300,Vitamins 300,Health,332.17,369.6,132,Supplier 12,2022-01-28
+301,Textbook 301,Books,276.7,575.32,175,Supplier 24,2020-01-12
+302,Brake Pad 302,Automotive,218.42,421.92,190,Supplier 24,2021-03-31
+303,Biography 303,Books,188.08,83.03,294,Supplier 44,2020-04-13
+304,Hat 304,Clothing,277.24,145.3,221,Supplier 25,2020-02-06
+305,Vase 305,Home & Garden,959.55,93.98,412,Supplier 1,2019-12-28
+306,Face Cream 306,Beauty,143.12,536.5,322,Supplier 34,2021-12-29
+307,Stuffed Animal 307,Toys,491.74,154.33,439,Supplier 37,2019-04-08
+308,Shampoo 308,Beauty,693.63,40.72,416,Supplier 17,2021-09-02
+309,Jacket 309,Clothing,747.14,159.56,184,Supplier 36,2022-02-15
+310,Cookbook 310,Books,29.63,77.14,444,Supplier 44,2020-02-12
+311,Bandage 311,Health,653.36,325.37,399,Supplier 19,2020-12-28
+312,Building Blocks 312,Toys,515.33,465.97,228,Supplier 6,2021-02-19
+313,First Aid Kit 313,Health,469.1,574.17,444,Supplier 11,2020-11-21
+314,Sunscreen 314,Beauty,616.18,245.84,464,Supplier 5,2019-06-12
+315,Table 315,Home & Garden,235.93,193.54,149,Supplier 46,2020-07-01
+316,Pain Relief 316,Health,401.49,533.18,399,Supplier 24,2021-12-02
+317,Brake Pad 317,Automotive,175.63,513.26,64,Supplier 47,2020-04-25
+318,Science Fiction 318,Books,703.68,52.64,85,Supplier 26,2019-07-30
+319,T-Shirt 319,Clothing,937.42,286.55,27,Supplier 2,2021-03-24
+320,Pasta 320,Food & Beverage,996.04,66.84,316,Supplier 10,2019-06-22
+321,Perfume 321,Beauty,237.05,443.87,226,Supplier 41,2019-09-16
+322,Garden Tool 322,Home & Garden,840.12,22.0,339,Supplier 23,2020-10-28
+323,Brake Pad 323,Automotive,975.22,326.65,139,Supplier 36,2021-06-30
+324,Cushion 324,Home & Garden,543.88,356.54,233,Supplier 41,2022-03-01
+325,Nail Polish 325,Beauty,643.38,322.6,465,Supplier 23,2021-09-13
+326,Tea 326,Food & Beverage,806.65,267.91,187,Supplier 27,2020-06-16
+327,Table 327,Home & Garden,20.44,316.37,388,Supplier 9,2020-12-05
+328,Biography 328,Books,539.74,414.22,251,Supplier 49,2021-09-04
+329,Novel 329,Books,768.2,479.79,305,Supplier 15,2019-01-15
+330,Chocolate 330,Food & Beverage,196.68,529.89,223,Supplier 26,2020-05-26
+331,Cushion 331,Home & Garden,739.74,236.89,193,Supplier 15,2020-06-22
+332,Jacket 332,Clothing,629.06,312.38,409,Supplier 40,2020-07-10
+333,Science Fiction 333,Books,745.49,486.24,211,Supplier 13,2019-05-21
+334,Chair 334,Home & Garden,296.69,383.95,316,Supplier 29,2020-07-11
+335,Thermometer 335,Health,195.9,16.54,25,Supplier 35,2019-02-15
+336,Lamp 336,Home & Garden,289.28,79.4,224,Supplier 47,2019-01-17
+337,Basketball 337,Sports,159.17,298.68,175,Supplier 27,2020-09-30
+338,Oil Filter 338,Automotive,469.04,475.9,169,Supplier 6,2019-10-27
+339,Tablet 339,Electronics,777.89,47.47,240,Supplier 12,2020-01-29
+340,History 340,Books,387.75,12.51,498,Supplier 50,2020-05-24
+341,Serum 341,Beauty,975.21,152.06,17,Supplier 13,2021-08-01
+342,Shoes 342,Clothing,669.34,129.03,199,Supplier 44,2020-10-01
+343,Board Game 343,Toys,632.86,30.1,479,Supplier 36,2021-12-02
+344,Dress 344,Clothing,486.41,182.79,184,Supplier 4,2020-03-22
+345,Jeans 345,Clothing,636.57,198.09,85,Supplier 18,2022-04-12
+346,Jacket 346,Clothing,791.24,10.31,21,Supplier 38,2021-08-31
+347,Protein Powder 347,Health,377.67,58.24,80,Supplier 32,2019-07-07
+348,First Aid Kit 348,Health,931.53,598.2,320,Supplier 4,2019-05-03
+349,Building Blocks 349,Toys,162.37,324.13,54,Supplier 9,2021-09-26
+350,Yoga Mat 350,Sports,981.85,474.19,387,Supplier 23,2021-06-17
+351,Basketball 351,Sports,692.35,218.11,68,Supplier 17,2019-03-22
+352,Wiper Blade 352,Automotive,443.12,180.36,356,Supplier 32,2020-01-24
+353,Protein Powder 353,Health,548.17,197.59,239,Supplier 18,2022-02-09
+354,Lamp 354,Home & Garden,535.82,272.38,419,Supplier 17,2022-01-14
+355,Doll 355,Toys,10.7,384.63,194,Supplier 47,2020-01-15
+356,Smartwatch 356,Electronics,858.25,466.73,122,Supplier 21,2019-05-10
+357,Pasta 357,Food & Beverage,393.61,316.82,254,Supplier 50,2022-02-03
+358,Garden Tool 358,Home & Garden,290.29,248.83,164,Supplier 8,2019-07-17
+359,Cereal 359,Food & Beverage,76.0,501.94,66,Supplier 12,2019-03-06
+360,Basketball 360,Sports,490.51,63.76,292,Supplier 42,2021-03-06
+361,Headlight 361,Automotive,627.72,356.23,25,Supplier 24,2020-03-28
+362,Pain Relief 362,Health,80.16,558.48,106,Supplier 42,2021-10-03
+363,Jacket 363,Clothing,803.0,41.12,285,Supplier 48,2021-05-01
+364,Stuffed Animal 364,Toys,711.34,495.07,136,Supplier 34,2019-03-25
+365,Socks 365,Clothing,310.86,567.04,491,Supplier 34,2019-07-18
+366,Hat 366,Clothing,238.7,234.27,98,Supplier 34,2020-05-24
+367,Pain Relief 367,Health,948.02,337.26,285,Supplier 27,2019-08-05
+368,First Aid Kit 368,Health,677.74,423.02,218,Supplier 7,2019-12-08
+369,Garden Tool 369,Home & Garden,407.53,205.82,80,Supplier 35,2021-06-26
+370,Puzzle 370,Toys,554.57,598.13,432,Supplier 24,2021-04-24
+371,Serum 371,Beauty,728.6,367.01,288,Supplier 35,2020-03-14
+372,Serum 372,Beauty,554.73,448.02,184,Supplier 29,2021-07-05
+373,Shampoo 373,Beauty,729.04,589.86,305,Supplier 2,2021-11-26
+374,Table 374,Home & Garden,16.49,590.71,109,Supplier 21,2019-02-14
+375,Mystery 375,Books,516.15,344.55,292,Supplier 10,2019-07-13
+376,Headphones 376,Electronics,362.09,87.35,187,Supplier 38,2020-05-26
+377,Yoga Mat 377,Sports,812.95,59.68,204,Supplier 37,2020-03-21
+378,Hat 378,Clothing,331.44,292.11,249,Supplier 45,2022-03-26
+379,Shoes 379,Clothing,645.82,27.24,413,Supplier 37,2021-02-20
+380,Socks 380,Clothing,65.35,463.69,178,Supplier 28,2021-05-03
+381,Socks 381,Clothing,772.68,449.87,434,Supplier 39,2019-01-24
+382,Shampoo 382,Beauty,311.73,29.5,276,Supplier 37,2019-11-03
+383,RC Car 383,Toys,700.78,96.15,344,Supplier 47,2021-03-15
+384,Air Freshener 384,Automotive,599.17,305.31,113,Supplier 28,2020-08-16
+385,Lipstick 385,Beauty,140.86,54.11,292,Supplier 48,2019-04-11
+386,Snacks 386,Food & Beverage,269.92,242.12,222,Supplier 50,2019-09-25
+387,Plant Pot 387,Home & Garden,563.69,295.28,333,Supplier 37,2020-02-06
+388,Juice 388,Food & Beverage,997.1,316.93,124,Supplier 5,2020-06-29
+389,Perfume 389,Beauty,687.88,347.73,57,Supplier 43,2021-04-27
+390,Perfume 390,Beauty,354.81,195.84,304,Supplier 42,2019-02-19
+391,Textbook 391,Books,987.77,371.65,411,Supplier 29,2019-10-26
+392,Car Battery 392,Automotive,924.96,143.93,350,Supplier 24,2019-11-16
+393,T-Shirt 393,Clothing,742.18,149.61,317,Supplier 10,2020-08-12
+394,Tablet 394,Electronics,696.85,71.21,230,Supplier 31,2019-02-16
+395,Board Game 395,Toys,742.6,131.07,279,Supplier 34,2020-06-13
+396,Snacks 396,Food & Beverage,626.8,595.42,355,Supplier 45,2019-02-07
+397,Nail Polish 397,Beauty,906.97,318.45,130,Supplier 11,2019-05-04
+398,Textbook 398,Books,791.29,372.69,27,Supplier 30,2019-01-18
+399,Jacket 399,Clothing,663.76,399.47,467,Supplier 43,2021-01-07
+400,T-Shirt 400,Clothing,299.56,530.62,197,Supplier 15,2021-02-18

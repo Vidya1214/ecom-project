@@ -1,0 +1,801 @@
+order_id,customer_id,order_date,status,shipping_address,shipping_city,shipping_state,shipping_zip
+1,364,2024-11-07 00:00:00,Pending,5268 Main St,Charlotte,CO,21537
+2,102,2023-01-17 00:00:00,Cancelled,7603 Main St,Denver,NY,15210
+3,473,2023-05-22 00:00:00,Cancelled,5095 Main St,Austin,NC,61563
+4,10,2022-11-18 00:00:00,Shipped,5865 Main St,Jacksonville,CA,40959
+5,142,2024-10-23 00:00:00,Pending,4321 Main St,San Francisco,NY,82737
+6,116,2023-07-28 00:00:00,Processing,5699 Main St,San Francisco,AZ,21507
+7,267,2024-02-22 00:00:00,Cancelled,3826 Main St,Columbus,CA,85090
+8,219,2022-11-09 00:00:00,Shipped,5495 Main St,Fort Worth,CO,27271
+9,335,2023-02-28 00:00:00,Processing,9619 Main St,Denver,TX,28102
+10,353,2023-09-25 00:00:00,Cancelled,2315 Main St,Columbus,AZ,96013
+11,163,2022-11-20 00:00:00,Pending,9231 Main St,Denver,TX,34134
+12,430,2023-10-13 00:00:00,Processing,583 Main St,Austin,OH,63903
+13,227,2023-09-14 00:00:00,Shipped,2589 Main St,San Antonio,TX,27241
+14,14,2023-01-14 00:00:00,Cancelled,4472 Main St,San Diego,CA,40266
+15,184,2022-02-23 00:00:00,Pending,7908 Main St,Phoenix,WA,89260
+16,365,2024-08-18 00:00:00,Shipped,3114 Main St,San Francisco,NC,72108
+17,84,2022-10-09 00:00:00,Processing,3807 Main St,Los Angeles,OH,11967
+18,487,2023-07-07 00:00:00,Delivered,3746 Main St,San Antonio,TX,18668
+19,475,2022-12-29 00:00:00,Delivered,8127 Main St,Austin,TX,42346
+20,208,2024-05-25 00:00:00,Pending,6332 Main St,Austin,CA,90151
+21,329,2024-12-11 00:00:00,Pending,8630 Main St,Houston,TX,69886
+22,450,2022-03-28 00:00:00,Processing,8598 Main St,Denver,CA,15144
+23,265,2024-03-04 00:00:00,Pending,3210 Main St,San Jose,TX,62171
+24,397,2023-09-16 00:00:00,Shipped,7658 Main St,Philadelphia,OH,48590
+25,354,2022-04-22 00:00:00,Cancelled,2430 Main St,Fort Worth,TX,21854
+26,58,2024-10-22 00:00:00,Processing,9691 Main St,Denver,AZ,61520
+27,166,2024-04-26 00:00:00,Delivered,508 Main St,Philadelphia,TX,87373
+28,452,2023-02-18 00:00:00,Delivered,1577 Main St,Dallas,TX,95010
+29,368,2022-12-02 00:00:00,Pending,1594 Main St,Houston,TX,93109
+30,44,2024-01-14 00:00:00,Cancelled,6392 Main St,Seattle,PA,59634
+31,23,2024-02-19 00:00:00,Processing,5591 Main St,Phoenix,PA,28953
+32,394,2023-01-02 00:00:00,Pending,6974 Main St,San Jose,CA,68491
+33,321,2023-08-15 00:00:00,Processing,2026 Main St,Phoenix,TX,10463
+34,7,2023-06-03 00:00:00,Delivered,8253 Main St,Charlotte,CO,10753
+35,122,2024-10-07 00:00:00,Processing,9747 Main St,Charlotte,TX,63759
+36,41,2024-06-23 00:00:00,Cancelled,9932 Main St,New York,CA,81741
+37,318,2023-07-24 00:00:00,Cancelled,3501 Main St,Los Angeles,PA,29432
+38,335,2022-04-23 00:00:00,Shipped,701 Main St,Phoenix,CA,97424
+39,170,2023-09-04 00:00:00,Pending,903 Main St,Houston,OH,33363
+40,345,2022-11-27 00:00:00,Shipped,9847 Main St,Denver,PA,69682
+41,477,2024-01-08 00:00:00,Pending,1625 Main St,San Jose,TX,58309
+42,420,2024-02-16 00:00:00,Pending,7101 Main St,Denver,IL,48382
+43,69,2024-08-22 00:00:00,Pending,4596 Main St,Austin,WA,64232
+44,108,2024-12-10 00:00:00,Processing,1053 Main St,Houston,WA,21491
+45,371,2024-09-17 00:00:00,Cancelled,4805 Main St,Columbus,TX,44034
+46,295,2024-12-12 00:00:00,Cancelled,5897 Main St,Phoenix,NC,78118
+47,253,2024-10-16 00:00:00,Processing,3912 Main St,San Jose,TX,10207
+48,13,2022-08-31 00:00:00,Delivered,2032 Main St,San Antonio,OH,64269
+49,171,2022-04-04 00:00:00,Shipped,9281 Main St,San Antonio,NY,93967
+50,354,2023-02-17 00:00:00,Shipped,4268 Main St,Chicago,CA,49358
+51,282,2024-11-03 00:00:00,Shipped,200 Main St,Houston,TX,54742
+52,371,2024-03-22 00:00:00,Cancelled,577 Main St,Philadelphia,TX,53321
+53,473,2023-11-24 00:00:00,Delivered,7874 Main St,Los Angeles,AZ,73110
+54,322,2022-11-15 00:00:00,Delivered,8897 Main St,Austin,TX,64257
+55,428,2022-04-25 00:00:00,Cancelled,5004 Main St,Austin,CO,80239
+56,107,2022-02-08 00:00:00,Cancelled,5534 Main St,Jacksonville,IL,29569
+57,431,2023-07-29 00:00:00,Pending,5656 Main St,San Francisco,CO,31753
+58,96,2024-03-08 00:00:00,Cancelled,2014 Main St,San Jose,TX,14145
+59,212,2023-07-11 00:00:00,Pending,8243 Main St,San Diego,FL,69232
+60,111,2023-09-12 00:00:00,Cancelled,5053 Main St,Philadelphia,TX,59049
+61,399,2022-03-18 00:00:00,Processing,1617 Main St,Fort Worth,WA,13268
+62,464,2024-09-15 00:00:00,Cancelled,2624 Main St,San Antonio,TX,73369
+63,159,2024-12-08 00:00:00,Shipped,2447 Main St,Houston,WA,98698
+64,106,2022-09-29 00:00:00,Pending,7626 Main St,San Francisco,WA,25182
+65,160,2022-01-09 00:00:00,Pending,9836 Main St,Chicago,TX,71194
+66,53,2022-04-05 00:00:00,Cancelled,5219 Main St,New York,CA,93735
+67,165,2023-03-06 00:00:00,Processing,3254 Main St,San Jose,TX,79766
+68,396,2023-10-16 00:00:00,Delivered,2027 Main St,Dallas,AZ,30643
+69,59,2023-07-15 00:00:00,Pending,9268 Main St,Seattle,TX,37076
+70,282,2023-12-19 00:00:00,Shipped,4540 Main St,Phoenix,CA,85246
+71,88,2023-05-17 00:00:00,Pending,5201 Main St,Austin,CO,68149
+72,67,2022-04-14 00:00:00,Pending,7812 Main St,Los Angeles,TX,60279
+73,45,2022-04-21 00:00:00,Delivered,6521 Main St,Philadelphia,TX,90781
+74,160,2023-12-30 00:00:00,Shipped,3346 Main St,Denver,IL,71039
+75,48,2022-09-27 00:00:00,Delivered,1693 Main St,Fort Worth,CA,99715
+76,241,2024-08-11 00:00:00,Processing,3766 Main St,Phoenix,TX,57638
+77,94,2024-03-13 00:00:00,Shipped,5420 Main St,Fort Worth,NC,13966
+78,244,2022-05-14 00:00:00,Pending,5858 Main St,Charlotte,TX,32387
+79,394,2023-08-02 00:00:00,Shipped,9515 Main St,Phoenix,WA,23491
+80,419,2024-04-10 00:00:00,Pending,5439 Main St,Denver,IL,49599
+81,237,2024-12-27 00:00:00,Delivered,9775 Main St,Columbus,CA,91379
+82,281,2023-05-15 00:00:00,Processing,8003 Main St,San Francisco,IL,54658
+83,417,2023-03-03 00:00:00,Cancelled,7163 Main St,Columbus,TX,81372
+84,89,2023-04-29 00:00:00,Pending,9507 Main St,Charlotte,TX,87616
+85,167,2024-08-06 00:00:00,Cancelled,1699 Main St,Fort Worth,PA,50374
+86,36,2024-04-11 00:00:00,Cancelled,1881 Main St,San Francisco,TX,74788
+87,47,2022-05-06 00:00:00,Processing,2376 Main St,New York,AZ,96623
+88,232,2022-11-02 00:00:00,Cancelled,4875 Main St,San Francisco,TX,35646
+89,349,2023-02-26 00:00:00,Shipped,5010 Main St,San Jose,OH,55123
+90,299,2022-07-02 00:00:00,Pending,8462 Main St,San Francisco,AZ,48559
+91,190,2022-05-08 00:00:00,Cancelled,970 Main St,New York,CO,57086
+92,441,2022-08-13 00:00:00,Shipped,610 Main St,San Diego,OH,87353
+93,321,2024-03-18 00:00:00,Shipped,6371 Main St,San Francisco,CA,67041
+94,340,2023-03-09 00:00:00,Processing,7880 Main St,Phoenix,TX,82800
+95,432,2024-02-27 00:00:00,Shipped,6935 Main St,Phoenix,CA,97826
+96,69,2022-09-15 00:00:00,Pending,1275 Main St,New York,AZ,73792
+97,500,2024-06-13 00:00:00,Processing,1487 Main St,Phoenix,OH,69772
+98,320,2024-05-21 00:00:00,Processing,7544 Main St,Seattle,OH,82358
+99,197,2024-07-10 00:00:00,Shipped,3798 Main St,Philadelphia,OH,89242
+100,296,2022-01-16 00:00:00,Delivered,3978 Main St,Seattle,TX,63849
+101,18,2024-01-22 00:00:00,Pending,9408 Main St,Charlotte,FL,24832
+102,493,2024-09-13 00:00:00,Pending,2427 Main St,Seattle,TX,70940
+103,41,2024-11-24 00:00:00,Cancelled,1549 Main St,San Diego,NC,92662
+104,351,2022-06-09 00:00:00,Cancelled,9596 Main St,San Jose,CA,55029
+105,399,2024-12-31 00:00:00,Pending,7781 Main St,Fort Worth,WA,71503
+106,216,2023-11-10 00:00:00,Shipped,4927 Main St,San Jose,PA,14630
+107,373,2023-09-15 00:00:00,Cancelled,4367 Main St,Los Angeles,NC,85778
+108,294,2022-12-13 00:00:00,Pending,4880 Main St,New York,CA,73538
+109,65,2022-06-18 00:00:00,Cancelled,1359 Main St,Dallas,TX,27372
+110,141,2023-07-30 00:00:00,Shipped,332 Main St,Houston,PA,87564
+111,338,2022-11-06 00:00:00,Delivered,6158 Main St,Philadelphia,TX,40958
+112,93,2024-09-20 00:00:00,Cancelled,642 Main St,Austin,IL,29014
+113,429,2022-11-12 00:00:00,Delivered,6865 Main St,San Francisco,CA,96594
+114,372,2024-06-20 00:00:00,Processing,3554 Main St,Jacksonville,CA,94182
+115,387,2023-06-26 00:00:00,Pending,960 Main St,Philadelphia,TX,62264
+116,155,2024-09-02 00:00:00,Delivered,8824 Main St,San Diego,CA,99589
+117,243,2024-03-09 00:00:00,Shipped,2478 Main St,Seattle,OH,11554
+118,475,2023-08-15 00:00:00,Delivered,6358 Main St,Austin,WA,99505
+119,50,2022-03-26 00:00:00,Cancelled,5897 Main St,Columbus,TX,53904
+120,137,2023-07-08 00:00:00,Pending,4283 Main St,San Francisco,TX,98511
+121,376,2023-05-11 00:00:00,Cancelled,3293 Main St,Seattle,TX,98829
+122,161,2023-01-04 00:00:00,Cancelled,273 Main St,New York,IL,11567
+123,51,2024-04-22 00:00:00,Cancelled,1802 Main St,Fort Worth,FL,38759
+124,129,2023-08-04 00:00:00,Processing,657 Main St,New York,IL,17455
+125,487,2023-03-21 00:00:00,Cancelled,2095 Main St,Houston,IL,89257
+126,193,2022-09-24 00:00:00,Cancelled,3127 Main St,Houston,PA,43205
+127,240,2023-08-27 00:00:00,Pending,7529 Main St,Dallas,OH,97500
+128,132,2023-10-25 00:00:00,Processing,1312 Main St,Dallas,CA,60174
+129,171,2024-03-06 00:00:00,Pending,4330 Main St,Dallas,PA,67747
+130,252,2022-05-23 00:00:00,Processing,6532 Main St,Philadelphia,NC,24212
+131,277,2022-10-22 00:00:00,Delivered,3678 Main St,Houston,TX,43947
+132,18,2022-07-31 00:00:00,Pending,1253 Main St,Dallas,TX,12459
+133,77,2024-10-16 00:00:00,Pending,719 Main St,San Francisco,TX,29871
+134,464,2023-11-07 00:00:00,Delivered,9514 Main St,New York,WA,74314
+135,224,2024-09-06 00:00:00,Delivered,1248 Main St,Denver,CA,10433
+136,489,2024-02-27 00:00:00,Delivered,2085 Main St,Denver,FL,53704
+137,206,2023-09-13 00:00:00,Pending,1585 Main St,Jacksonville,CO,54572
+138,431,2022-06-14 00:00:00,Delivered,4850 Main St,San Antonio,PA,82676
+139,496,2022-03-22 00:00:00,Delivered,3229 Main St,San Jose,CA,23994
+140,250,2024-01-06 00:00:00,Pending,7275 Main St,San Antonio,AZ,14679
+141,13,2023-01-31 00:00:00,Cancelled,4007 Main St,Charlotte,CA,18256
+142,256,2023-09-23 00:00:00,Cancelled,7461 Main St,New York,CA,54470
+143,173,2022-04-25 00:00:00,Pending,6743 Main St,Houston,TX,95701
+144,235,2024-12-07 00:00:00,Cancelled,2540 Main St,San Diego,IL,14833
+145,251,2022-10-17 00:00:00,Pending,7820 Main St,Los Angeles,CA,95037
+146,8,2022-09-25 00:00:00,Processing,918 Main St,San Jose,TX,69793
+147,428,2022-12-16 00:00:00,Cancelled,1147 Main St,Houston,TX,75161
+148,33,2023-03-28 00:00:00,Processing,7083 Main St,Austin,CA,52498
+149,500,2022-09-05 00:00:00,Cancelled,9043 Main St,Phoenix,TX,37948
+150,304,2022-04-04 00:00:00,Processing,5596 Main St,Chicago,TX,45899
+151,388,2022-10-17 00:00:00,Delivered,2853 Main St,Jacksonville,CO,31627
+152,125,2024-06-17 00:00:00,Cancelled,766 Main St,Phoenix,TX,92863
+153,399,2024-02-10 00:00:00,Processing,356 Main St,Charlotte,IL,10832
+154,92,2022-01-15 00:00:00,Pending,9827 Main St,San Jose,OH,72391
+155,106,2022-09-17 00:00:00,Processing,4539 Main St,Seattle,TX,64005
+156,481,2023-05-05 00:00:00,Processing,716 Main St,Philadelphia,NC,90222
+157,322,2022-06-30 00:00:00,Shipped,5799 Main St,Columbus,NY,83100
+158,99,2023-04-28 00:00:00,Pending,8786 Main St,Houston,FL,80742
+159,113,2024-11-05 00:00:00,Delivered,3509 Main St,Dallas,CA,35391
+160,408,2022-08-19 00:00:00,Processing,7872 Main St,Charlotte,PA,30940
+161,28,2022-03-30 00:00:00,Shipped,4770 Main St,San Antonio,OH,42949
+162,316,2023-11-16 00:00:00,Delivered,809 Main St,Houston,CA,80432
+163,81,2022-12-27 00:00:00,Pending,8047 Main St,Seattle,TX,19287
+164,370,2023-04-27 00:00:00,Delivered,9810 Main St,Austin,OH,36050
+165,118,2023-10-30 00:00:00,Pending,5443 Main St,San Diego,TX,41079
+166,446,2024-04-24 00:00:00,Processing,6252 Main St,San Diego,IL,71733
+167,28,2024-09-19 00:00:00,Delivered,2474 Main St,San Antonio,TX,33338
+168,192,2024-03-04 00:00:00,Processing,7599 Main St,San Antonio,FL,45349
+169,172,2023-02-19 00:00:00,Processing,625 Main St,Los Angeles,TX,27891
+170,437,2022-08-16 00:00:00,Delivered,7613 Main St,Columbus,PA,55033
+171,454,2023-03-27 00:00:00,Shipped,9989 Main St,Philadelphia,PA,85775
+172,45,2023-04-16 00:00:00,Delivered,8648 Main St,Charlotte,TX,87539
+173,429,2024-08-27 00:00:00,Delivered,4673 Main St,New York,OH,42329
+174,168,2023-05-23 00:00:00,Delivered,9593 Main St,San Diego,AZ,85196
+175,214,2022-01-11 00:00:00,Pending,756 Main St,Charlotte,WA,14406
+176,272,2024-05-21 00:00:00,Delivered,7952 Main St,Houston,TX,74918
+177,43,2023-05-08 00:00:00,Cancelled,303 Main St,Columbus,TX,27394
+178,152,2024-01-05 00:00:00,Processing,1586 Main St,New York,NC,97691
+179,83,2023-09-17 00:00:00,Delivered,9445 Main St,New York,TX,70786
+180,448,2022-10-11 00:00:00,Delivered,3130 Main St,Jacksonville,TX,93021
+181,441,2022-01-03 00:00:00,Pending,6405 Main St,Austin,WA,14287
+182,219,2023-08-31 00:00:00,Shipped,8987 Main St,San Antonio,IL,91324
+183,377,2023-11-19 00:00:00,Pending,8533 Main St,Jacksonville,CA,24544
+184,188,2024-02-24 00:00:00,Delivered,769 Main St,Jacksonville,FL,32972
+185,288,2022-05-18 00:00:00,Processing,2367 Main St,Austin,CA,80730
+186,333,2022-08-21 00:00:00,Delivered,9604 Main St,San Antonio,CA,52003
+187,460,2023-12-24 00:00:00,Shipped,8350 Main St,Columbus,TX,17138
+188,191,2022-05-10 00:00:00,Shipped,7512 Main St,Charlotte,WA,79033
+189,241,2022-09-09 00:00:00,Cancelled,8830 Main St,San Jose,TX,91389
+190,410,2024-01-24 00:00:00,Pending,3185 Main St,Fort Worth,IL,20508
+191,460,2024-03-11 00:00:00,Processing,4824 Main St,Chicago,TX,31596
+192,58,2023-07-20 00:00:00,Processing,8231 Main St,Phoenix,TX,78247
+193,151,2022-02-16 00:00:00,Delivered,8970 Main St,Phoenix,NC,55442
+194,228,2024-05-10 00:00:00,Pending,4876 Main St,San Antonio,IL,12888
+195,428,2023-04-21 00:00:00,Cancelled,5603 Main St,Columbus,TX,95951
+196,249,2023-10-31 00:00:00,Cancelled,8786 Main St,Denver,TX,70031
+197,291,2023-09-15 00:00:00,Processing,5121 Main St,Philadelphia,TX,39724
+198,191,2024-09-18 00:00:00,Shipped,875 Main St,Phoenix,FL,47274
+199,490,2024-07-22 00:00:00,Processing,2734 Main St,Denver,CA,33891
+200,430,2022-12-26 00:00:00,Processing,2741 Main St,San Diego,TX,15393
+201,295,2023-10-11 00:00:00,Processing,7323 Main St,Dallas,FL,34182
+202,288,2023-02-25 00:00:00,Pending,5292 Main St,Jacksonville,AZ,58878
+203,277,2024-07-07 00:00:00,Processing,8843 Main St,San Jose,TX,13266
+204,477,2024-04-08 00:00:00,Delivered,2481 Main St,Fort Worth,TX,30454
+205,497,2022-01-09 00:00:00,Cancelled,8413 Main St,Austin,CA,72116
+206,497,2023-08-17 00:00:00,Cancelled,2509 Main St,Fort Worth,TX,24721
+207,461,2024-09-07 00:00:00,Pending,2384 Main St,Denver,TX,50380
+208,206,2022-02-20 00:00:00,Cancelled,3710 Main St,Fort Worth,FL,22121
+209,29,2023-10-31 00:00:00,Cancelled,3297 Main St,Seattle,CA,46428
+210,12,2023-02-05 00:00:00,Pending,8921 Main St,Fort Worth,IL,77081
+211,100,2024-03-18 00:00:00,Delivered,5306 Main St,Seattle,CA,97394
+212,204,2024-01-10 00:00:00,Processing,7106 Main St,Jacksonville,CA,58867
+213,146,2022-01-25 00:00:00,Shipped,5856 Main St,San Jose,TX,83535
+214,111,2022-06-29 00:00:00,Delivered,6909 Main St,Fort Worth,CA,31468
+215,374,2024-05-18 00:00:00,Delivered,2386 Main St,Chicago,AZ,37234
+216,244,2023-09-14 00:00:00,Cancelled,5595 Main St,Chicago,CA,21593
+217,210,2022-01-14 00:00:00,Shipped,6891 Main St,Philadelphia,CO,70570
+218,103,2022-10-08 00:00:00,Processing,6354 Main St,San Jose,CO,74302
+219,422,2022-03-28 00:00:00,Shipped,9688 Main St,San Jose,NC,83306
+220,115,2024-08-07 00:00:00,Pending,140 Main St,Phoenix,TX,49343
+221,64,2024-08-25 00:00:00,Shipped,6934 Main St,Philadelphia,NC,94513
+222,15,2023-05-17 00:00:00,Pending,4641 Main St,Charlotte,IL,88497
+223,298,2024-01-11 00:00:00,Delivered,9366 Main St,Columbus,TX,92312
+224,499,2024-09-01 00:00:00,Pending,6214 Main St,Seattle,NY,44018
+225,298,2022-11-30 00:00:00,Pending,2494 Main St,Austin,TX,27759
+226,84,2024-01-02 00:00:00,Pending,4567 Main St,Jacksonville,OH,93394
+227,25,2023-12-31 00:00:00,Shipped,4878 Main St,Seattle,IL,77353
+228,393,2023-02-01 00:00:00,Processing,1648 Main St,Philadelphia,CO,52284
+229,424,2023-10-10 00:00:00,Shipped,4547 Main St,Jacksonville,TX,80047
+230,422,2023-12-22 00:00:00,Processing,311 Main St,Phoenix,WA,46885
+231,399,2024-02-03 00:00:00,Delivered,6850 Main St,Austin,PA,23424
+232,80,2023-03-23 00:00:00,Cancelled,3722 Main St,San Antonio,CO,90403
+233,434,2024-12-12 00:00:00,Cancelled,9129 Main St,Houston,OH,70357
+234,60,2022-06-06 00:00:00,Processing,384 Main St,Charlotte,FL,50838
+235,72,2024-01-13 00:00:00,Delivered,9891 Main St,Seattle,TX,32571
+236,15,2023-09-16 00:00:00,Pending,3743 Main St,Phoenix,AZ,39697
+237,65,2023-09-22 00:00:00,Processing,2233 Main St,Chicago,OH,24643
+238,10,2022-06-09 00:00:00,Delivered,7165 Main St,Los Angeles,TX,24131
+239,407,2022-03-09 00:00:00,Cancelled,9818 Main St,Los Angeles,NC,25587
+240,23,2023-06-03 00:00:00,Pending,5042 Main St,New York,TX,26225
+241,301,2023-02-25 00:00:00,Processing,3127 Main St,Jacksonville,NY,21898
+242,434,2022-10-26 00:00:00,Shipped,9598 Main St,Jacksonville,FL,31044
+243,400,2024-10-22 00:00:00,Cancelled,4062 Main St,Seattle,IL,22989
+244,271,2022-01-29 00:00:00,Processing,3238 Main St,San Jose,PA,80402
+245,499,2022-01-09 00:00:00,Pending,3606 Main St,Seattle,NC,58033
+246,226,2023-01-15 00:00:00,Pending,3063 Main St,Jacksonville,CA,65586
+247,264,2023-03-15 00:00:00,Processing,6777 Main St,Houston,TX,26202
+248,57,2024-08-12 00:00:00,Cancelled,2326 Main St,Charlotte,FL,47784
+249,43,2022-03-25 00:00:00,Shipped,8188 Main St,Houston,CA,47173
+250,308,2024-07-24 00:00:00,Shipped,7373 Main St,San Diego,CO,63383
+251,438,2023-08-19 00:00:00,Delivered,3193 Main St,Chicago,NC,99015
+252,92,2024-01-23 00:00:00,Pending,8155 Main St,Houston,CA,67417
+253,338,2024-12-06 00:00:00,Pending,2053 Main St,Phoenix,CA,62510
+254,380,2022-07-28 00:00:00,Processing,1160 Main St,Jacksonville,TX,54385
+255,305,2023-02-15 00:00:00,Delivered,2111 Main St,San Diego,OH,75419
+256,392,2023-07-25 00:00:00,Cancelled,9826 Main St,Dallas,CA,56674
+257,342,2024-09-01 00:00:00,Cancelled,6726 Main St,Charlotte,WA,46554
+258,394,2022-10-29 00:00:00,Delivered,1870 Main St,Houston,TX,74138
+259,119,2024-10-15 00:00:00,Processing,586 Main St,Houston,CA,18942
+260,348,2024-10-17 00:00:00,Pending,3034 Main St,San Francisco,TX,30019
+261,319,2023-09-13 00:00:00,Cancelled,1678 Main St,Chicago,WA,74512
+262,104,2024-08-12 00:00:00,Shipped,8257 Main St,Charlotte,WA,44296
+263,415,2023-12-05 00:00:00,Cancelled,9055 Main St,New York,CA,66414
+264,197,2022-09-01 00:00:00,Delivered,5253 Main St,San Francisco,TX,70248
+265,17,2022-03-15 00:00:00,Processing,9220 Main St,San Jose,PA,74419
+266,69,2024-06-01 00:00:00,Shipped,6474 Main St,Charlotte,TX,84560
+267,338,2024-10-01 00:00:00,Cancelled,8937 Main St,Charlotte,NC,83695
+268,260,2022-11-17 00:00:00,Pending,6512 Main St,Dallas,NC,87469
+269,316,2024-02-13 00:00:00,Shipped,4760 Main St,Austin,CA,13689
+270,66,2022-04-03 00:00:00,Shipped,5815 Main St,New York,TX,59882
+271,220,2022-07-19 00:00:00,Shipped,5955 Main St,Columbus,FL,17398
+272,127,2023-05-16 00:00:00,Processing,5213 Main St,Chicago,IL,49965
+273,173,2022-08-23 00:00:00,Processing,422 Main St,Denver,TX,14899
+274,337,2024-08-01 00:00:00,Delivered,9406 Main St,Seattle,OH,44946
+275,357,2022-02-11 00:00:00,Delivered,9733 Main St,New York,TX,59510
+276,166,2024-03-10 00:00:00,Cancelled,1701 Main St,Charlotte,TX,98488
+277,173,2023-02-26 00:00:00,Delivered,8337 Main St,Austin,PA,90586
+278,187,2023-09-06 00:00:00,Delivered,3405 Main St,Charlotte,IL,80232
+279,148,2023-03-15 00:00:00,Shipped,878 Main St,San Jose,CA,39607
+280,368,2022-07-08 00:00:00,Cancelled,1652 Main St,Austin,TX,18817
+281,244,2024-12-23 00:00:00,Delivered,3536 Main St,Jacksonville,IL,95398
+282,259,2023-09-11 00:00:00,Shipped,7192 Main St,Denver,TX,36224
+283,206,2024-04-28 00:00:00,Shipped,8543 Main St,Fort Worth,CO,33671
+284,322,2022-02-08 00:00:00,Cancelled,3156 Main St,Charlotte,TX,96613
+285,138,2024-08-15 00:00:00,Cancelled,7206 Main St,Los Angeles,WA,36299
+286,237,2024-01-17 00:00:00,Processing,4038 Main St,Phoenix,CA,67067
+287,164,2024-04-20 00:00:00,Pending,3435 Main St,Columbus,TX,47623
+288,132,2022-11-25 00:00:00,Cancelled,3968 Main St,San Francisco,CA,24884
+289,99,2022-11-04 00:00:00,Pending,4123 Main St,San Jose,TX,73620
+290,217,2024-06-12 00:00:00,Pending,3409 Main St,Philadelphia,TX,27882
+291,133,2022-03-01 00:00:00,Shipped,9122 Main St,Philadelphia,CA,73680
+292,29,2022-02-10 00:00:00,Pending,5243 Main St,San Jose,IL,63347
+293,344,2024-01-15 00:00:00,Pending,6602 Main St,Phoenix,CA,24671
+294,478,2024-10-21 00:00:00,Pending,8651 Main St,Seattle,TX,75070
+295,122,2022-07-04 00:00:00,Cancelled,2103 Main St,Austin,TX,86588
+296,413,2024-03-09 00:00:00,Processing,7028 Main St,San Antonio,AZ,24000
+297,110,2022-12-25 00:00:00,Shipped,7300 Main St,Columbus,TX,87264
+298,252,2022-04-25 00:00:00,Cancelled,6239 Main St,Houston,TX,81531
+299,244,2024-05-17 00:00:00,Processing,4650 Main St,Phoenix,FL,72288
+300,421,2024-01-24 00:00:00,Shipped,445 Main St,Los Angeles,CA,98027
+301,130,2023-05-06 00:00:00,Cancelled,6402 Main St,San Jose,FL,99816
+302,274,2022-09-07 00:00:00,Processing,7348 Main St,San Francisco,NY,61508
+303,155,2023-06-08 00:00:00,Pending,3957 Main St,San Jose,TX,31001
+304,324,2024-06-17 00:00:00,Shipped,6756 Main St,Los Angeles,TX,20498
+305,242,2024-10-03 00:00:00,Delivered,5551 Main St,Columbus,TX,31016
+306,260,2023-06-19 00:00:00,Pending,5864 Main St,Columbus,CO,52830
+307,356,2024-07-17 00:00:00,Pending,953 Main St,Philadelphia,TX,94030
+308,2,2022-10-06 00:00:00,Delivered,3378 Main St,San Jose,TX,85472
+309,57,2022-06-18 00:00:00,Processing,4189 Main St,Seattle,AZ,87858
+310,406,2024-04-20 00:00:00,Shipped,7497 Main St,Charlotte,AZ,44167
+311,352,2022-12-22 00:00:00,Cancelled,5467 Main St,San Jose,TX,21062
+312,189,2024-04-28 00:00:00,Processing,6547 Main St,San Francisco,CA,12717
+313,473,2022-02-17 00:00:00,Cancelled,3847 Main St,Chicago,TX,35987
+314,360,2023-06-21 00:00:00,Processing,915 Main St,San Francisco,OH,88694
+315,77,2023-06-17 00:00:00,Pending,6128 Main St,Philadelphia,TX,11850
+316,223,2024-12-12 00:00:00,Delivered,8196 Main St,Houston,CA,36626
+317,485,2023-01-26 00:00:00,Shipped,4817 Main St,Charlotte,CA,27065
+318,439,2024-06-02 00:00:00,Processing,9931 Main St,San Antonio,CA,98760
+319,215,2023-01-23 00:00:00,Processing,6793 Main St,Phoenix,NY,48036
+320,121,2023-06-21 00:00:00,Cancelled,7488 Main St,San Diego,FL,86402
+321,44,2024-07-27 00:00:00,Pending,7782 Main St,Phoenix,TX,62108
+322,366,2023-03-11 00:00:00,Delivered,7035 Main St,Dallas,IL,22488
+323,27,2022-05-01 00:00:00,Shipped,3947 Main St,Charlotte,FL,89478
+324,3,2022-04-04 00:00:00,Shipped,8366 Main St,San Francisco,CA,61733
+325,68,2024-01-30 00:00:00,Cancelled,773 Main St,Philadelphia,TX,32264
+326,253,2024-10-28 00:00:00,Shipped,7769 Main St,Phoenix,IL,51591
+327,222,2024-12-22 00:00:00,Processing,4366 Main St,Houston,TX,15788
+328,256,2022-09-19 00:00:00,Shipped,6007 Main St,Columbus,CA,44500
+329,265,2023-06-25 00:00:00,Shipped,7239 Main St,Philadelphia,TX,74392
+330,285,2022-11-06 00:00:00,Delivered,971 Main St,San Antonio,AZ,17152
+331,94,2023-04-16 00:00:00,Pending,7804 Main St,Dallas,PA,71228
+332,60,2024-06-12 00:00:00,Delivered,768 Main St,Fort Worth,FL,83512
+333,235,2024-09-20 00:00:00,Delivered,1943 Main St,Phoenix,TX,55823
+334,105,2022-07-11 00:00:00,Shipped,3059 Main St,Philadelphia,WA,45755
+335,299,2023-03-11 00:00:00,Pending,8718 Main St,Philadelphia,OH,20070
+336,394,2023-05-20 00:00:00,Delivered,1645 Main St,Austin,NY,47261
+337,202,2022-09-07 00:00:00,Shipped,9772 Main St,Houston,TX,30155
+338,42,2022-03-01 00:00:00,Delivered,7961 Main St,Fort Worth,TX,87883
+339,169,2022-01-12 00:00:00,Pending,7523 Main St,Austin,AZ,37704
+340,411,2022-04-10 00:00:00,Shipped,5394 Main St,Los Angeles,IL,81716
+341,48,2024-02-21 00:00:00,Delivered,4280 Main St,Philadelphia,CA,62286
+342,11,2022-07-02 00:00:00,Processing,2769 Main St,San Francisco,CA,47347
+343,62,2022-11-12 00:00:00,Shipped,8142 Main St,Columbus,CA,99779
+344,184,2022-09-26 00:00:00,Pending,6120 Main St,Seattle,TX,74175
+345,454,2024-07-01 00:00:00,Delivered,7905 Main St,Dallas,OH,21825
+346,416,2024-05-15 00:00:00,Shipped,3153 Main St,Columbus,OH,22182
+347,263,2022-03-24 00:00:00,Shipped,7694 Main St,San Diego,AZ,74922
+348,323,2024-12-15 00:00:00,Cancelled,1475 Main St,San Jose,TX,67325
+349,465,2022-06-12 00:00:00,Delivered,5021 Main St,Phoenix,AZ,99694
+350,431,2023-09-08 00:00:00,Processing,8670 Main St,Columbus,CA,84519
+351,283,2022-04-08 00:00:00,Pending,838 Main St,Seattle,TX,76932
+352,212,2024-05-20 00:00:00,Pending,7712 Main St,Dallas,FL,43405
+353,394,2022-06-17 00:00:00,Cancelled,366 Main St,Houston,TX,33534
+354,432,2023-01-09 00:00:00,Delivered,841 Main St,Chicago,OH,49013
+355,301,2023-10-05 00:00:00,Delivered,7471 Main St,Dallas,TX,34535
+356,95,2023-03-09 00:00:00,Pending,9996 Main St,Dallas,TX,66858
+357,10,2024-12-30 00:00:00,Pending,6570 Main St,Houston,NY,32509
+358,236,2024-09-04 00:00:00,Delivered,9961 Main St,Charlotte,CA,91067
+359,354,2024-01-09 00:00:00,Delivered,5058 Main St,Chicago,AZ,27709
+360,98,2022-01-29 00:00:00,Pending,360 Main St,San Antonio,NY,37424
+361,333,2024-09-12 00:00:00,Processing,4061 Main St,Columbus,CO,35023
+362,155,2022-06-26 00:00:00,Delivered,2527 Main St,Charlotte,OH,12859
+363,86,2022-08-27 00:00:00,Processing,7395 Main St,Charlotte,NC,12572
+364,300,2024-07-09 00:00:00,Processing,3398 Main St,San Jose,CA,16674
+365,5,2023-11-15 00:00:00,Pending,7174 Main St,Columbus,NC,85846
+366,19,2023-08-19 00:00:00,Delivered,6648 Main St,Charlotte,WA,87468
+367,119,2024-09-26 00:00:00,Pending,8755 Main St,New York,OH,85550
+368,284,2023-10-09 00:00:00,Pending,4488 Main St,Columbus,NC,25327
+369,319,2024-10-10 00:00:00,Shipped,7445 Main St,Columbus,NY,31146
+370,372,2023-08-13 00:00:00,Processing,7788 Main St,Jacksonville,TX,40422
+371,113,2024-11-05 00:00:00,Cancelled,5656 Main St,Fort Worth,AZ,48455
+372,492,2024-03-10 00:00:00,Delivered,6002 Main St,Charlotte,PA,91506
+373,145,2023-03-01 00:00:00,Pending,8011 Main St,Phoenix,PA,36146
+374,311,2022-11-17 00:00:00,Delivered,1753 Main St,Columbus,NC,49800
+375,108,2023-04-26 00:00:00,Cancelled,870 Main St,New York,FL,44184
+376,347,2024-01-02 00:00:00,Processing,2962 Main St,Seattle,CA,18344
+377,221,2023-11-23 00:00:00,Pending,3814 Main St,Houston,CO,39372
+378,133,2024-09-23 00:00:00,Shipped,5920 Main St,Los Angeles,CO,45060
+379,437,2022-11-06 00:00:00,Cancelled,1806 Main St,Los Angeles,TX,69917
+380,500,2022-08-16 00:00:00,Pending,1769 Main St,Denver,CA,76493
+381,86,2022-08-04 00:00:00,Pending,3465 Main St,Jacksonville,PA,48289
+382,391,2024-06-23 00:00:00,Cancelled,8265 Main St,Houston,AZ,94815
+383,172,2024-01-15 00:00:00,Processing,2114 Main St,San Antonio,TX,64493
+384,126,2022-01-14 00:00:00,Delivered,5692 Main St,San Jose,WA,32447
+385,137,2022-06-24 00:00:00,Shipped,6899 Main St,Jacksonville,CA,29871
+386,216,2024-12-20 00:00:00,Processing,2360 Main St,Columbus,OH,63648
+387,488,2024-07-28 00:00:00,Cancelled,6027 Main St,New York,TX,29082
+388,368,2022-01-21 00:00:00,Cancelled,1240 Main St,Chicago,TX,51262
+389,396,2024-04-02 00:00:00,Processing,7211 Main St,Los Angeles,CA,14861
+390,463,2022-11-06 00:00:00,Cancelled,1047 Main St,Seattle,CA,64959
+391,454,2024-04-03 00:00:00,Cancelled,5086 Main St,Austin,FL,11035
+392,461,2023-07-27 00:00:00,Cancelled,2506 Main St,San Francisco,TX,94394
+393,455,2023-02-25 00:00:00,Cancelled,7344 Main St,Jacksonville,CA,35859
+394,44,2023-09-10 00:00:00,Pending,8905 Main St,Austin,CA,26515
+395,277,2024-12-01 00:00:00,Shipped,3601 Main St,Chicago,WA,82323
+396,267,2023-10-02 00:00:00,Shipped,2721 Main St,New York,NY,80770
+397,124,2023-06-14 00:00:00,Shipped,7026 Main St,Seattle,TX,17857
+398,133,2024-02-03 00:00:00,Cancelled,5907 Main St,Houston,CA,95322
+399,230,2022-09-13 00:00:00,Shipped,9478 Main St,New York,TX,54430
+400,413,2023-04-29 00:00:00,Cancelled,9366 Main St,Denver,CA,55919
+401,146,2023-09-05 00:00:00,Cancelled,2393 Main St,San Francisco,WA,42457
+402,168,2022-08-04 00:00:00,Cancelled,9641 Main St,San Antonio,FL,69547
+403,76,2022-07-20 00:00:00,Delivered,6851 Main St,Chicago,IL,18151
+404,455,2024-05-20 00:00:00,Processing,7902 Main St,San Antonio,TX,20233
+405,347,2024-01-27 00:00:00,Cancelled,6698 Main St,Denver,WA,61744
+406,300,2023-06-25 00:00:00,Delivered,7037 Main St,Fort Worth,NC,64646
+407,74,2022-11-30 00:00:00,Cancelled,2182 Main St,Charlotte,TX,26958
+408,442,2024-11-17 00:00:00,Cancelled,2034 Main St,San Antonio,TX,72043
+409,383,2022-03-08 00:00:00,Processing,9259 Main St,Jacksonville,TX,88852
+410,57,2024-04-16 00:00:00,Pending,6155 Main St,San Jose,CA,78521
+411,61,2022-11-10 00:00:00,Shipped,5095 Main St,Jacksonville,CA,48532
+412,15,2024-09-22 00:00:00,Processing,2428 Main St,Columbus,CA,49998
+413,111,2023-08-04 00:00:00,Processing,8108 Main St,New York,TX,81766
+414,35,2023-12-16 00:00:00,Pending,6941 Main St,Charlotte,CA,84155
+415,461,2024-07-15 00:00:00,Shipped,6281 Main St,Charlotte,AZ,28156
+416,326,2024-10-30 00:00:00,Delivered,7471 Main St,Fort Worth,AZ,52626
+417,410,2022-07-02 00:00:00,Cancelled,6811 Main St,San Francisco,CA,61825
+418,277,2023-11-26 00:00:00,Pending,7359 Main St,Dallas,IL,31707
+419,293,2022-02-20 00:00:00,Shipped,9292 Main St,Houston,CO,21161
+420,490,2023-01-30 00:00:00,Cancelled,8977 Main St,Los Angeles,WA,34824
+421,258,2024-09-01 00:00:00,Pending,2070 Main St,Denver,PA,12486
+422,403,2023-07-18 00:00:00,Processing,4118 Main St,Fort Worth,IL,79932
+423,206,2023-10-19 00:00:00,Cancelled,837 Main St,Charlotte,NY,54558
+424,93,2024-06-14 00:00:00,Delivered,494 Main St,Seattle,TX,60070
+425,47,2023-06-11 00:00:00,Pending,1727 Main St,Denver,PA,47401
+426,94,2022-10-22 00:00:00,Shipped,1568 Main St,Phoenix,CA,63382
+427,31,2022-12-13 00:00:00,Cancelled,5429 Main St,Philadelphia,NY,17667
+428,200,2023-09-03 00:00:00,Pending,5343 Main St,Phoenix,OH,52495
+429,193,2023-06-13 00:00:00,Pending,949 Main St,San Antonio,CA,88250
+430,253,2023-04-30 00:00:00,Cancelled,8364 Main St,San Francisco,TX,45296
+431,163,2022-05-05 00:00:00,Delivered,9162 Main St,Columbus,IL,73461
+432,209,2022-03-01 00:00:00,Processing,405 Main St,Dallas,CO,86830
+433,127,2022-07-27 00:00:00,Cancelled,2157 Main St,San Jose,OH,68455
+434,434,2022-06-21 00:00:00,Cancelled,3433 Main St,Phoenix,FL,80836
+435,401,2022-12-11 00:00:00,Processing,8906 Main St,Columbus,CO,69210
+436,1,2022-03-27 00:00:00,Delivered,4839 Main St,Philadelphia,NY,17887
+437,140,2024-09-14 00:00:00,Cancelled,4210 Main St,San Francisco,FL,92864
+438,300,2023-03-12 00:00:00,Cancelled,4709 Main St,Los Angeles,PA,80004
+439,154,2022-05-24 00:00:00,Pending,6576 Main St,Houston,AZ,82938
+440,450,2023-07-27 00:00:00,Delivered,3554 Main St,Seattle,TX,99404
+441,326,2023-12-03 00:00:00,Shipped,7517 Main St,Dallas,CA,96805
+442,175,2023-10-21 00:00:00,Processing,7633 Main St,Austin,NY,27527
+443,312,2022-01-05 00:00:00,Delivered,170 Main St,New York,PA,64154
+444,391,2024-09-28 00:00:00,Delivered,8916 Main St,Chicago,IL,80601
+445,457,2022-03-05 00:00:00,Delivered,2122 Main St,Jacksonville,CA,88815
+446,199,2024-01-04 00:00:00,Processing,238 Main St,Houston,TX,58559
+447,228,2023-01-31 00:00:00,Pending,3729 Main St,New York,TX,99201
+448,99,2024-01-03 00:00:00,Pending,5067 Main St,San Diego,CA,74724
+449,19,2024-01-14 00:00:00,Shipped,8174 Main St,San Antonio,NY,35701
+450,57,2024-03-22 00:00:00,Shipped,9424 Main St,Seattle,NC,32344
+451,338,2023-02-01 00:00:00,Cancelled,9979 Main St,Philadelphia,IL,87091
+452,382,2022-09-20 00:00:00,Pending,2187 Main St,Dallas,CA,78561
+453,99,2023-07-16 00:00:00,Pending,8831 Main St,Dallas,CO,69497
+454,481,2022-01-05 00:00:00,Delivered,949 Main St,Austin,OH,63330
+455,63,2023-07-16 00:00:00,Cancelled,7744 Main St,Charlotte,FL,77797
+456,453,2022-03-31 00:00:00,Processing,869 Main St,Dallas,OH,79784
+457,162,2024-07-08 00:00:00,Pending,6520 Main St,San Antonio,TX,20722
+458,378,2022-02-21 00:00:00,Processing,7043 Main St,Chicago,CA,35805
+459,169,2022-12-03 00:00:00,Shipped,1129 Main St,Houston,NY,72910
+460,414,2024-06-03 00:00:00,Pending,9808 Main St,Austin,TX,42394
+461,243,2022-08-09 00:00:00,Processing,5683 Main St,Los Angeles,TX,78114
+462,484,2023-04-30 00:00:00,Pending,9929 Main St,Fort Worth,TX,91965
+463,297,2024-07-03 00:00:00,Pending,1501 Main St,Los Angeles,CA,59465
+464,456,2023-10-04 00:00:00,Pending,2189 Main St,Los Angeles,TX,17181
+465,313,2023-09-10 00:00:00,Delivered,1177 Main St,Houston,CA,83303
+466,151,2022-04-17 00:00:00,Delivered,6681 Main St,Houston,OH,40554
+467,233,2022-01-22 00:00:00,Delivered,7705 Main St,Columbus,TX,54514
+468,233,2022-02-23 00:00:00,Cancelled,5477 Main St,San Antonio,TX,23459
+469,305,2022-01-26 00:00:00,Pending,9813 Main St,San Antonio,AZ,93540
+470,132,2024-11-08 00:00:00,Shipped,6997 Main St,Charlotte,TX,34369
+471,71,2023-05-13 00:00:00,Pending,1091 Main St,Phoenix,CA,86614
+472,263,2024-06-11 00:00:00,Shipped,5198 Main St,Denver,AZ,29321
+473,159,2024-08-19 00:00:00,Cancelled,5718 Main St,San Jose,FL,11059
+474,301,2024-11-26 00:00:00,Processing,1039 Main St,San Diego,WA,83328
+475,217,2022-04-22 00:00:00,Shipped,3301 Main St,San Antonio,TX,18965
+476,97,2023-12-01 00:00:00,Delivered,7757 Main St,Austin,TX,90753
+477,215,2023-09-06 00:00:00,Shipped,2758 Main St,Houston,TX,15530
+478,113,2024-10-12 00:00:00,Pending,3754 Main St,San Diego,TX,91778
+479,123,2023-03-13 00:00:00,Delivered,5531 Main St,San Francisco,TX,62469
+480,423,2023-01-13 00:00:00,Pending,6044 Main St,New York,IL,56908
+481,285,2022-03-03 00:00:00,Pending,2433 Main St,San Jose,TX,35480
+482,23,2024-01-08 00:00:00,Pending,3362 Main St,San Antonio,CA,32825
+483,454,2023-03-25 00:00:00,Shipped,2955 Main St,Austin,CO,42239
+484,101,2023-01-01 00:00:00,Pending,2984 Main St,Dallas,TX,12751
+485,195,2022-10-09 00:00:00,Pending,5644 Main St,San Antonio,CA,69795
+486,190,2023-05-07 00:00:00,Shipped,2907 Main St,Seattle,OH,18569
+487,74,2022-08-31 00:00:00,Processing,3207 Main St,San Antonio,CO,59570
+488,163,2024-02-06 00:00:00,Cancelled,7137 Main St,San Diego,CA,90744
+489,438,2023-01-23 00:00:00,Cancelled,4919 Main St,Phoenix,TX,42397
+490,323,2022-04-20 00:00:00,Shipped,2171 Main St,Seattle,NC,37425
+491,402,2022-06-16 00:00:00,Delivered,1162 Main St,Philadelphia,WA,60871
+492,192,2024-11-08 00:00:00,Delivered,8601 Main St,Fort Worth,PA,52182
+493,270,2024-02-05 00:00:00,Delivered,8206 Main St,Charlotte,TX,86177
+494,327,2024-04-01 00:00:00,Cancelled,699 Main St,San Antonio,CA,36607
+495,442,2024-07-14 00:00:00,Processing,6586 Main St,San Antonio,CA,65708
+496,293,2024-02-12 00:00:00,Processing,6229 Main St,Dallas,CO,21109
+497,385,2022-10-03 00:00:00,Pending,4934 Main St,Fort Worth,WA,56081
+498,299,2023-04-17 00:00:00,Pending,7722 Main St,Seattle,TX,65850
+499,240,2024-07-12 00:00:00,Delivered,6800 Main St,Jacksonville,NC,51552
+500,196,2023-07-14 00:00:00,Pending,3042 Main St,Fort Worth,CA,44815
+501,184,2022-06-05 00:00:00,Pending,4925 Main St,Seattle,WA,81650
+502,403,2022-06-10 00:00:00,Shipped,3831 Main St,Houston,TX,19351
+503,20,2024-01-08 00:00:00,Cancelled,3381 Main St,Austin,TX,98487
+504,129,2023-11-06 00:00:00,Shipped,4596 Main St,San Antonio,AZ,81188
+505,5,2023-06-19 00:00:00,Shipped,4717 Main St,Jacksonville,CA,63183
+506,242,2022-01-25 00:00:00,Cancelled,2545 Main St,San Francisco,CA,39743
+507,243,2023-03-06 00:00:00,Processing,8551 Main St,Denver,TX,70476
+508,406,2023-11-29 00:00:00,Pending,5229 Main St,San Antonio,OH,64747
+509,225,2023-03-06 00:00:00,Delivered,9249 Main St,New York,FL,28212
+510,157,2022-09-20 00:00:00,Pending,8288 Main St,Jacksonville,TX,39555
+511,218,2024-05-08 00:00:00,Delivered,8908 Main St,San Jose,TX,86933
+512,291,2022-02-17 00:00:00,Pending,2379 Main St,Phoenix,TX,84473
+513,196,2024-03-11 00:00:00,Processing,6500 Main St,Chicago,CO,60650
+514,244,2023-01-21 00:00:00,Pending,5487 Main St,Fort Worth,CA,22221
+515,54,2022-12-18 00:00:00,Cancelled,3010 Main St,Los Angeles,NC,13517
+516,102,2023-01-18 00:00:00,Pending,6422 Main St,San Jose,TX,40544
+517,338,2023-08-20 00:00:00,Cancelled,1246 Main St,Fort Worth,CA,58319
+518,6,2024-11-27 00:00:00,Processing,5453 Main St,Columbus,CA,30582
+519,67,2022-08-15 00:00:00,Cancelled,6955 Main St,Charlotte,IL,60986
+520,67,2023-02-27 00:00:00,Processing,5175 Main St,Columbus,NC,30811
+521,301,2023-09-28 00:00:00,Processing,8332 Main St,Fort Worth,TX,36437
+522,74,2022-01-16 00:00:00,Delivered,1148 Main St,San Francisco,CA,78925
+523,467,2023-11-05 00:00:00,Cancelled,8143 Main St,Fort Worth,TX,85514
+524,378,2022-03-22 00:00:00,Pending,4817 Main St,Fort Worth,FL,48987
+525,314,2024-03-11 00:00:00,Processing,6900 Main St,San Diego,PA,90967
+526,235,2024-06-03 00:00:00,Delivered,3105 Main St,Houston,CA,15723
+527,454,2023-05-06 00:00:00,Processing,4585 Main St,Denver,CA,97380
+528,358,2022-05-17 00:00:00,Processing,8185 Main St,Columbus,CO,25889
+529,40,2024-01-26 00:00:00,Pending,8364 Main St,Austin,OH,69105
+530,130,2022-12-04 00:00:00,Processing,8391 Main St,Los Angeles,TX,13501
+531,328,2022-05-30 00:00:00,Delivered,6344 Main St,Austin,CA,35480
+532,20,2024-03-23 00:00:00,Pending,4205 Main St,Houston,AZ,52875
+533,249,2024-08-08 00:00:00,Delivered,1217 Main St,Chicago,CO,96117
+534,366,2023-05-12 00:00:00,Delivered,2397 Main St,Charlotte,TX,31150
+535,430,2022-12-16 00:00:00,Pending,1746 Main St,Philadelphia,CA,26272
+536,380,2024-12-30 00:00:00,Delivered,2859 Main St,Chicago,NY,98785
+537,79,2023-07-14 00:00:00,Delivered,5966 Main St,Philadelphia,TX,14514
+538,111,2024-12-26 00:00:00,Delivered,882 Main St,Seattle,TX,61199
+539,228,2023-09-24 00:00:00,Pending,9900 Main St,New York,CA,59465
+540,476,2023-02-18 00:00:00,Processing,6238 Main St,San Diego,TX,21978
+541,216,2022-02-02 00:00:00,Pending,338 Main St,Austin,TX,99123
+542,113,2022-05-10 00:00:00,Pending,2850 Main St,Philadelphia,CA,64484
+543,56,2024-11-15 00:00:00,Shipped,5386 Main St,Denver,TX,91877
+544,479,2023-03-01 00:00:00,Cancelled,6572 Main St,Columbus,TX,40462
+545,55,2023-03-14 00:00:00,Shipped,5398 Main St,Philadelphia,NY,62709
+546,7,2023-10-10 00:00:00,Delivered,3585 Main St,Fort Worth,CA,18652
+547,333,2023-07-25 00:00:00,Cancelled,6145 Main St,Los Angeles,IL,38647
+548,155,2024-04-21 00:00:00,Cancelled,8285 Main St,Houston,CO,84606
+549,129,2022-12-18 00:00:00,Pending,9928 Main St,Austin,CA,98853
+550,171,2022-09-30 00:00:00,Processing,5309 Main St,Charlotte,IL,53922
+551,312,2022-02-06 00:00:00,Cancelled,7454 Main St,San Francisco,WA,93963
+552,258,2023-04-22 00:00:00,Cancelled,317 Main St,San Diego,NY,90786
+553,159,2022-09-12 00:00:00,Processing,7120 Main St,San Diego,IL,17854
+554,192,2022-10-09 00:00:00,Delivered,4959 Main St,San Antonio,AZ,59250
+555,329,2023-02-23 00:00:00,Pending,4000 Main St,Fort Worth,TX,27598
+556,163,2023-07-24 00:00:00,Pending,8633 Main St,Columbus,CA,13105
+557,434,2023-04-15 00:00:00,Shipped,5715 Main St,San Diego,TX,80688
+558,465,2022-04-21 00:00:00,Processing,3744 Main St,San Francisco,WA,52157
+559,227,2023-01-11 00:00:00,Pending,1158 Main St,Charlotte,IL,35226
+560,325,2022-04-17 00:00:00,Processing,3445 Main St,Phoenix,IL,32764
+561,121,2023-02-23 00:00:00,Cancelled,1380 Main St,Columbus,TX,50824
+562,370,2022-12-03 00:00:00,Processing,4112 Main St,Columbus,PA,89410
+563,156,2023-05-25 00:00:00,Shipped,9544 Main St,Fort Worth,TX,45633
+564,41,2024-09-12 00:00:00,Shipped,6624 Main St,San Francisco,PA,71697
+565,217,2024-06-22 00:00:00,Cancelled,7201 Main St,Phoenix,NC,12596
+566,219,2024-02-21 00:00:00,Pending,5018 Main St,Denver,AZ,82463
+567,132,2022-12-26 00:00:00,Delivered,7696 Main St,San Jose,TX,47122
+568,288,2024-02-08 00:00:00,Cancelled,7978 Main St,Chicago,TX,27911
+569,101,2024-08-19 00:00:00,Processing,3206 Main St,New York,NY,75627
+570,252,2024-02-06 00:00:00,Delivered,6912 Main St,San Francisco,FL,60336
+571,158,2024-09-29 00:00:00,Cancelled,1267 Main St,Columbus,CA,26315
+572,478,2024-02-28 00:00:00,Cancelled,2760 Main St,San Antonio,OH,43457
+573,261,2023-12-15 00:00:00,Delivered,6132 Main St,Los Angeles,CA,65579
+574,125,2023-05-21 00:00:00,Delivered,665 Main St,Jacksonville,NY,97251
+575,134,2022-10-30 00:00:00,Cancelled,7562 Main St,Phoenix,TX,42429
+576,7,2022-11-27 00:00:00,Pending,1612 Main St,San Francisco,CA,86829
+577,266,2022-06-14 00:00:00,Processing,7029 Main St,Philadelphia,OH,43144
+578,257,2023-09-11 00:00:00,Cancelled,6371 Main St,San Jose,OH,21648
+579,326,2022-08-12 00:00:00,Cancelled,5742 Main St,Phoenix,TX,37462
+580,358,2024-03-26 00:00:00,Shipped,205 Main St,Philadelphia,NC,10206
+581,36,2022-07-18 00:00:00,Delivered,8700 Main St,Columbus,CA,66485
+582,91,2022-12-16 00:00:00,Shipped,3153 Main St,Phoenix,TX,73762
+583,258,2023-01-08 00:00:00,Pending,7483 Main St,San Antonio,PA,36337
+584,384,2022-05-01 00:00:00,Processing,3243 Main St,Dallas,OH,67767
+585,445,2022-08-12 00:00:00,Processing,1407 Main St,San Jose,IL,59509
+586,142,2022-09-13 00:00:00,Pending,5705 Main St,New York,CA,72638
+587,345,2024-09-20 00:00:00,Pending,255 Main St,Los Angeles,TX,10947
+588,50,2022-03-27 00:00:00,Processing,8657 Main St,New York,CA,89034
+589,493,2024-12-01 00:00:00,Shipped,8061 Main St,Charlotte,TX,89216
+590,173,2024-05-29 00:00:00,Shipped,5720 Main St,Austin,CA,57344
+591,194,2024-03-27 00:00:00,Cancelled,1037 Main St,Jacksonville,TX,23130
+592,234,2022-01-07 00:00:00,Delivered,2375 Main St,New York,TX,79550
+593,487,2023-07-27 00:00:00,Processing,6136 Main St,Fort Worth,NC,77490
+594,339,2024-04-26 00:00:00,Processing,151 Main St,Austin,NY,93070
+595,448,2024-01-08 00:00:00,Pending,5433 Main St,Fort Worth,CA,89529
+596,205,2024-09-19 00:00:00,Cancelled,1433 Main St,Jacksonville,OH,72406
+597,376,2022-07-25 00:00:00,Delivered,4914 Main St,San Antonio,AZ,78164
+598,17,2024-10-30 00:00:00,Processing,8258 Main St,Chicago,CA,98219
+599,87,2024-08-14 00:00:00,Delivered,1995 Main St,Charlotte,CO,41575
+600,109,2023-05-14 00:00:00,Processing,1565 Main St,Houston,OH,13830
+601,476,2022-11-25 00:00:00,Shipped,6383 Main St,Dallas,CA,43767
+602,488,2024-09-02 00:00:00,Pending,2324 Main St,Denver,NC,21854
+603,447,2023-11-13 00:00:00,Processing,9536 Main St,Chicago,TX,59415
+604,335,2024-02-21 00:00:00,Cancelled,7259 Main St,San Diego,CA,43959
+605,149,2022-08-25 00:00:00,Pending,1924 Main St,Chicago,TX,87620
+606,382,2023-01-21 00:00:00,Pending,9485 Main St,Jacksonville,AZ,51074
+607,296,2024-02-18 00:00:00,Pending,5192 Main St,Los Angeles,CO,34885
+608,217,2024-03-05 00:00:00,Shipped,6080 Main St,Phoenix,WA,96998
+609,55,2023-03-31 00:00:00,Delivered,250 Main St,Denver,TX,51409
+610,418,2022-10-24 00:00:00,Shipped,3686 Main St,Charlotte,TX,29323
+611,75,2023-08-04 00:00:00,Pending,9912 Main St,Austin,CA,75847
+612,141,2022-09-10 00:00:00,Cancelled,7936 Main St,San Antonio,NC,48206
+613,31,2024-02-11 00:00:00,Shipped,2601 Main St,San Antonio,CA,16889
+614,439,2023-01-02 00:00:00,Delivered,6519 Main St,San Jose,PA,12826
+615,173,2024-03-14 00:00:00,Delivered,7856 Main St,Jacksonville,CA,61257
+616,271,2022-05-28 00:00:00,Shipped,4726 Main St,San Antonio,CO,61612
+617,68,2022-07-19 00:00:00,Shipped,9609 Main St,Los Angeles,CA,69969
+618,296,2022-12-02 00:00:00,Processing,7339 Main St,Charlotte,CA,28982
+619,112,2023-03-06 00:00:00,Processing,249 Main St,Jacksonville,TX,98908
+620,193,2022-10-30 00:00:00,Delivered,2856 Main St,Los Angeles,TX,56607
+621,92,2024-08-28 00:00:00,Pending,2022 Main St,Seattle,TX,87777
+622,497,2024-06-07 00:00:00,Processing,6719 Main St,San Diego,CA,25571
+623,204,2023-05-09 00:00:00,Delivered,5059 Main St,Philadelphia,CA,97914
+624,399,2022-07-03 00:00:00,Delivered,6360 Main St,Dallas,TX,58145
+625,62,2022-01-24 00:00:00,Pending,1453 Main St,Houston,NC,94070
+626,116,2024-11-09 00:00:00,Pending,9714 Main St,Charlotte,TX,22393
+627,197,2023-01-06 00:00:00,Delivered,7205 Main St,San Jose,AZ,23033
+628,33,2023-10-29 00:00:00,Cancelled,3129 Main St,San Francisco,NY,61615
+629,251,2024-12-21 00:00:00,Pending,8601 Main St,Denver,TX,37192
+630,93,2022-08-29 00:00:00,Cancelled,3048 Main St,New York,CO,68619
+631,63,2023-10-06 00:00:00,Pending,2210 Main St,San Antonio,PA,21510
+632,436,2023-06-10 00:00:00,Pending,1486 Main St,Houston,WA,49135
+633,495,2024-01-15 00:00:00,Cancelled,2911 Main St,Columbus,NY,42550
+634,24,2023-09-08 00:00:00,Cancelled,4907 Main St,Denver,TX,28331
+635,356,2024-10-01 00:00:00,Shipped,8663 Main St,Jacksonville,CO,76924
+636,353,2023-03-06 00:00:00,Pending,832 Main St,San Diego,CA,34651
+637,154,2022-10-18 00:00:00,Processing,2298 Main St,Denver,TX,87566
+638,143,2024-01-06 00:00:00,Processing,7014 Main St,Chicago,CO,43419
+639,196,2023-06-18 00:00:00,Processing,6654 Main St,Fort Worth,IL,43315
+640,482,2024-05-21 00:00:00,Processing,8880 Main St,San Antonio,IL,92518
+641,325,2023-07-06 00:00:00,Processing,6197 Main St,Seattle,PA,65009
+642,162,2022-11-11 00:00:00,Delivered,6308 Main St,New York,CA,20161
+643,64,2023-07-08 00:00:00,Cancelled,1902 Main St,Denver,OH,18645
+644,328,2023-11-06 00:00:00,Pending,6044 Main St,Austin,TX,29179
+645,141,2023-04-08 00:00:00,Pending,1704 Main St,San Francisco,CA,59628
+646,401,2022-08-04 00:00:00,Pending,2979 Main St,Seattle,CA,87178
+647,49,2024-09-29 00:00:00,Cancelled,5816 Main St,San Jose,CO,45527
+648,460,2022-07-22 00:00:00,Pending,2897 Main St,Austin,CA,33681
+649,413,2023-12-08 00:00:00,Cancelled,9138 Main St,San Francisco,NC,87635
+650,133,2022-09-19 00:00:00,Pending,8514 Main St,Phoenix,AZ,28700
+651,291,2024-02-15 00:00:00,Shipped,966 Main St,Jacksonville,CA,98895
+652,362,2024-05-06 00:00:00,Delivered,3099 Main St,Fort Worth,FL,71428
+653,147,2024-10-25 00:00:00,Shipped,7108 Main St,Seattle,CA,50001
+654,486,2022-06-28 00:00:00,Shipped,6760 Main St,Austin,IL,93188
+655,40,2022-06-12 00:00:00,Processing,1634 Main St,Philadelphia,CA,21086
+656,284,2023-08-09 00:00:00,Delivered,275 Main St,Columbus,WA,27881
+657,255,2024-09-09 00:00:00,Cancelled,8822 Main St,Houston,CA,11821
+658,467,2023-01-25 00:00:00,Pending,7062 Main St,Denver,FL,42011
+659,351,2024-12-17 00:00:00,Cancelled,793 Main St,Fort Worth,PA,98410
+660,463,2024-12-08 00:00:00,Processing,2964 Main St,Chicago,FL,27474
+661,181,2024-11-18 00:00:00,Pending,7025 Main St,Charlotte,CA,32345
+662,497,2024-02-04 00:00:00,Pending,5637 Main St,San Diego,CO,25448
+663,154,2023-08-18 00:00:00,Delivered,4909 Main St,Dallas,TX,10292
+664,112,2024-03-17 00:00:00,Shipped,8546 Main St,Los Angeles,TX,90969
+665,30,2024-09-26 00:00:00,Shipped,196 Main St,Fort Worth,TX,49105
+666,55,2023-12-26 00:00:00,Pending,5829 Main St,Philadelphia,CA,56469
+667,52,2022-01-19 00:00:00,Delivered,8161 Main St,San Antonio,IL,79349
+668,461,2024-11-19 00:00:00,Processing,6829 Main St,Houston,NC,10905
+669,394,2022-11-15 00:00:00,Shipped,3804 Main St,Charlotte,CA,59061
+670,187,2023-09-05 00:00:00,Delivered,3084 Main St,Denver,TX,24246
+671,337,2024-06-17 00:00:00,Delivered,2751 Main St,Phoenix,FL,66880
+672,184,2022-01-12 00:00:00,Processing,1913 Main St,San Antonio,CA,15276
+673,203,2022-10-01 00:00:00,Delivered,5526 Main St,Los Angeles,PA,97320
+674,486,2023-02-12 00:00:00,Delivered,4454 Main St,Houston,OH,74103
+675,410,2024-10-11 00:00:00,Processing,5422 Main St,San Francisco,WA,60967
+676,57,2022-09-27 00:00:00,Pending,446 Main St,Phoenix,AZ,55104
+677,7,2024-10-21 00:00:00,Processing,952 Main St,Austin,OH,88261
+678,223,2022-01-17 00:00:00,Delivered,4842 Main St,San Jose,NC,20828
+679,127,2024-05-28 00:00:00,Cancelled,2598 Main St,Seattle,PA,42698
+680,393,2023-07-30 00:00:00,Pending,4417 Main St,San Diego,OH,36006
+681,362,2024-08-28 00:00:00,Pending,8330 Main St,Philadelphia,TX,87489
+682,118,2022-11-01 00:00:00,Pending,2267 Main St,San Francisco,CA,45895
+683,476,2023-01-29 00:00:00,Processing,7084 Main St,New York,TX,21919
+684,195,2022-04-15 00:00:00,Delivered,8701 Main St,San Jose,CA,39068
+685,219,2023-11-20 00:00:00,Delivered,1105 Main St,Seattle,OH,94393
+686,156,2022-04-16 00:00:00,Pending,4511 Main St,Jacksonville,TX,56009
+687,127,2024-05-06 00:00:00,Shipped,879 Main St,Philadelphia,CA,10070
+688,339,2022-04-17 00:00:00,Shipped,3573 Main St,San Jose,NC,46721
+689,221,2022-07-26 00:00:00,Processing,4233 Main St,Charlotte,FL,53815
+690,58,2023-09-16 00:00:00,Pending,323 Main St,Denver,AZ,53412
+691,380,2024-01-09 00:00:00,Shipped,9748 Main St,Seattle,FL,41228
+692,108,2023-07-20 00:00:00,Cancelled,6392 Main St,Chicago,TX,27102
+693,22,2022-09-04 00:00:00,Cancelled,3220 Main St,San Antonio,TX,22928
+694,483,2022-06-03 00:00:00,Cancelled,5718 Main St,San Jose,NC,36476
+695,370,2024-12-28 00:00:00,Processing,817 Main St,Phoenix,TX,64815
+696,457,2023-06-02 00:00:00,Cancelled,5790 Main St,Jacksonville,TX,92557
+697,467,2022-08-29 00:00:00,Delivered,1209 Main St,Charlotte,OH,78650
+698,405,2024-10-28 00:00:00,Pending,2835 Main St,Dallas,AZ,47965
+699,490,2022-04-04 00:00:00,Cancelled,1096 Main St,San Antonio,CA,74884
+700,446,2024-12-26 00:00:00,Cancelled,1328 Main St,Philadelphia,TX,76752
+701,288,2024-02-26 00:00:00,Delivered,6667 Main St,Dallas,TX,34125
+702,82,2022-01-08 00:00:00,Cancelled,3668 Main St,New York,WA,69695
+703,363,2024-10-28 00:00:00,Cancelled,4340 Main St,San Jose,CA,48844
+704,283,2023-07-04 00:00:00,Pending,2903 Main St,San Diego,CA,79935
+705,150,2023-05-03 00:00:00,Pending,2527 Main St,Dallas,AZ,45446
+706,329,2022-04-16 00:00:00,Processing,3540 Main St,Denver,TX,10183
+707,324,2023-12-13 00:00:00,Cancelled,6147 Main St,Austin,IL,81994
+708,370,2023-06-25 00:00:00,Processing,6790 Main St,San Jose,TX,17505
+709,422,2022-01-22 00:00:00,Shipped,3692 Main St,Dallas,PA,43552
+710,276,2022-02-02 00:00:00,Cancelled,1843 Main St,San Francisco,TX,92081
+711,419,2023-02-27 00:00:00,Delivered,3714 Main St,Austin,TX,36728
+712,80,2024-03-20 00:00:00,Delivered,3896 Main St,Columbus,FL,29442
+713,48,2024-09-08 00:00:00,Delivered,3073 Main St,Fort Worth,PA,33083
+714,292,2023-01-22 00:00:00,Delivered,3055 Main St,San Jose,NY,50653
+715,454,2022-11-30 00:00:00,Processing,6558 Main St,San Antonio,IL,28811
+716,219,2022-05-28 00:00:00,Processing,7555 Main St,San Francisco,TX,79045
+717,373,2022-10-09 00:00:00,Pending,9984 Main St,Houston,CA,60330
+718,57,2022-02-12 00:00:00,Pending,816 Main St,Phoenix,CA,20957
+719,74,2023-07-03 00:00:00,Cancelled,321 Main St,New York,TX,81089
+720,437,2023-11-25 00:00:00,Pending,3414 Main St,Phoenix,NC,83774
+721,418,2024-06-28 00:00:00,Processing,5136 Main St,Austin,NC,30252
+722,29,2023-05-15 00:00:00,Cancelled,4482 Main St,Denver,TX,12779
+723,53,2022-04-02 00:00:00,Cancelled,4961 Main St,Houston,WA,64432
+724,1,2022-10-18 00:00:00,Processing,493 Main St,San Diego,OH,60512
+725,181,2022-10-29 00:00:00,Shipped,3800 Main St,San Francisco,TX,74463
+726,57,2022-12-14 00:00:00,Processing,1766 Main St,San Jose,FL,19999
+727,61,2023-11-15 00:00:00,Shipped,1489 Main St,Los Angeles,AZ,33339
+728,272,2024-05-27 00:00:00,Shipped,9924 Main St,Philadelphia,OH,29689
+729,320,2023-09-10 00:00:00,Shipped,5807 Main St,Houston,TX,75437
+730,478,2024-01-26 00:00:00,Shipped,1351 Main St,New York,AZ,95964
+731,164,2022-10-28 00:00:00,Processing,6499 Main St,Fort Worth,NC,18822
+732,296,2022-08-20 00:00:00,Delivered,4662 Main St,Phoenix,IL,52343
+733,94,2022-09-19 00:00:00,Delivered,5877 Main St,Austin,NC,65552
+734,356,2024-09-12 00:00:00,Delivered,9958 Main St,Austin,AZ,95715
+735,197,2023-05-19 00:00:00,Delivered,9100 Main St,Charlotte,CO,79962
+736,273,2024-10-05 00:00:00,Cancelled,3870 Main St,San Francisco,IL,86148
+737,270,2024-05-13 00:00:00,Cancelled,3693 Main St,Chicago,CA,57409
+738,105,2022-01-06 00:00:00,Pending,6037 Main St,Denver,NC,27510
+739,31,2022-08-14 00:00:00,Shipped,6012 Main St,Phoenix,CA,70344
+740,428,2022-10-23 00:00:00,Cancelled,6998 Main St,San Diego,TX,39437
+741,383,2022-04-25 00:00:00,Processing,2020 Main St,Phoenix,CA,13453
+742,191,2024-05-19 00:00:00,Pending,1836 Main St,Chicago,NC,87847
+743,16,2022-11-20 00:00:00,Processing,6084 Main St,Phoenix,IL,42118
+744,7,2022-06-07 00:00:00,Cancelled,6923 Main St,Phoenix,PA,71573
+745,384,2022-10-14 00:00:00,Cancelled,5007 Main St,Charlotte,OH,54215
+746,401,2024-06-28 00:00:00,Pending,4798 Main St,Houston,AZ,17864
+747,310,2022-03-07 00:00:00,Processing,8345 Main St,Philadelphia,NY,61955
+748,349,2024-05-17 00:00:00,Delivered,9179 Main St,Dallas,WA,50112
+749,217,2023-04-11 00:00:00,Processing,4553 Main St,Chicago,WA,59487
+750,381,2022-09-14 00:00:00,Processing,6660 Main St,Los Angeles,CA,61418
+751,422,2023-01-12 00:00:00,Cancelled,1364 Main St,Fort Worth,NC,51050
+752,424,2024-04-09 00:00:00,Delivered,2800 Main St,Los Angeles,FL,94757
+753,100,2024-05-18 00:00:00,Shipped,1876 Main St,Houston,IL,57540
+754,15,2023-11-19 00:00:00,Processing,4723 Main St,Philadelphia,CO,23954
+755,109,2022-05-14 00:00:00,Cancelled,279 Main St,San Jose,TX,82311
+756,327,2023-02-18 00:00:00,Pending,4037 Main St,Dallas,IL,84727
+757,289,2022-04-02 00:00:00,Delivered,848 Main St,Los Angeles,TX,22217
+758,5,2023-09-25 00:00:00,Shipped,4726 Main St,San Francisco,WA,35543
+759,385,2023-10-07 00:00:00,Delivered,5930 Main St,Phoenix,TX,53426
+760,460,2024-04-14 00:00:00,Cancelled,1754 Main St,Seattle,AZ,13104
+761,245,2024-02-22 00:00:00,Cancelled,712 Main St,San Jose,PA,29862
+762,41,2024-08-06 00:00:00,Pending,3894 Main St,San Antonio,AZ,31108
+763,265,2024-10-24 00:00:00,Cancelled,8673 Main St,Austin,TX,27196
+764,149,2023-11-26 00:00:00,Shipped,7159 Main St,Los Angeles,CA,41340
+765,313,2023-03-04 00:00:00,Cancelled,1328 Main St,Phoenix,NC,22767
+766,74,2022-01-31 00:00:00,Shipped,9064 Main St,Chicago,NC,22335
+767,161,2024-07-20 00:00:00,Processing,4943 Main St,Philadelphia,IL,46715
+768,181,2024-01-15 00:00:00,Pending,1265 Main St,Philadelphia,TX,43809
+769,132,2024-08-27 00:00:00,Delivered,2401 Main St,Houston,NC,15189
+770,440,2024-01-15 00:00:00,Shipped,6668 Main St,Columbus,AZ,67780
+771,263,2024-01-22 00:00:00,Cancelled,5238 Main St,Jacksonville,IL,99417
+772,260,2024-04-26 00:00:00,Delivered,4406 Main St,Los Angeles,CA,42088
+773,80,2022-01-17 00:00:00,Pending,4862 Main St,San Francisco,PA,84728
+774,438,2024-03-28 00:00:00,Pending,3754 Main St,San Francisco,TX,97706
+775,179,2022-07-11 00:00:00,Delivered,7775 Main St,Denver,TX,24302
+776,93,2022-06-25 00:00:00,Pending,6603 Main St,Columbus,TX,62628
+777,34,2023-11-05 00:00:00,Shipped,5710 Main St,Charlotte,TX,72419
+778,143,2022-08-23 00:00:00,Delivered,727 Main St,Denver,AZ,71599
+779,328,2022-10-26 00:00:00,Processing,5345 Main St,Los Angeles,CA,18178
+780,405,2024-01-11 00:00:00,Delivered,7856 Main St,San Antonio,CA,37720
+781,488,2022-02-16 00:00:00,Delivered,4521 Main St,Dallas,PA,20956
+782,36,2022-10-18 00:00:00,Shipped,6736 Main St,Chicago,CA,69168
+783,269,2024-05-09 00:00:00,Processing,4350 Main St,Philadelphia,CA,22116
+784,176,2024-05-27 00:00:00,Shipped,2795 Main St,San Antonio,FL,64932
+785,244,2024-09-13 00:00:00,Cancelled,2732 Main St,Columbus,FL,84752
+786,422,2024-03-07 00:00:00,Pending,9289 Main St,San Antonio,IL,97551
+787,166,2022-10-24 00:00:00,Shipped,332 Main St,Phoenix,TX,29331
+788,443,2024-10-19 00:00:00,Shipped,1961 Main St,Columbus,TX,78248
+789,231,2022-01-08 00:00:00,Processing,7461 Main St,Houston,CA,38655
+790,216,2023-01-20 00:00:00,Cancelled,2821 Main St,San Francisco,TX,55624
+791,488,2023-03-06 00:00:00,Processing,9550 Main St,New York,FL,57683
+792,155,2022-02-03 00:00:00,Shipped,8326 Main St,Houston,NC,95054
+793,212,2024-07-22 00:00:00,Delivered,5862 Main St,Jacksonville,CO,65816
+794,499,2024-12-07 00:00:00,Shipped,1957 Main St,Philadelphia,TX,66149
+795,91,2024-02-04 00:00:00,Cancelled,9846 Main St,Philadelphia,CO,67131
+796,146,2024-02-21 00:00:00,Delivered,4740 Main St,Houston,IL,23606
+797,333,2022-07-03 00:00:00,Pending,6838 Main St,Houston,NC,91766
+798,325,2022-07-24 00:00:00,Delivered,8347 Main St,Los Angeles,CA,65134
+799,115,2023-03-10 00:00:00,Delivered,9137 Main St,San Francisco,TX,35632
+800,487,2024-08-19 00:00:00,Pending,5844 Main St,Fort Worth,OH,94523
