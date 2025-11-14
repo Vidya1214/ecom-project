@@ -203,4 +203,3 @@ For questions or issues, please open an issue on GitHub or contact the project m
 ---
 
 **Developed using Cursor IDE** 🚀
-
